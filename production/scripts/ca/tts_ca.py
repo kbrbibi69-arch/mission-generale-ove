@@ -69,17 +69,64 @@ def synth(say):
     out.append(a[last:])
     return np.concatenate(out), [(round(t, 3), round(o), round(e)) for _, t, o, e in cuts]
 
+# ---- méthode « greffe » (retenue si SCRIPT["ove"]["methode"] == "greffe") : le mot OVE est l'enregistrement fourni,
+# transformé vers la voix de la narratrice (Praat « Change gender » : formants ×1,2, hauteur 205 Hz, durée resserrée),
+# puis placé dans la phrase de synthèse : en début de proposition (« ; OVE Plénior… »), il précède la suite synthétisée ;
+# au milieu (« Fondation OVE, »), la narratrice marque un léger suspens (…) dont le silence reçoit le mot.
+from parselmouth.praat import call
+def ove_clip():
+    src = os.path.join(ROOT, OV["source"]); tmp = os.path.join(OUT, "ove-source.wav")
+    if not os.path.exists(tmp): os.system(f'ffmpeg -loglevel error -y -i "{src}" -ar {SR} -ac 1 "{tmp}"')
+    u = parselmouth.Sound(tmp).extract_part(OV["extrait"][0], OV["extrait"][1])
+    g = call(u, "Change gender", 75, 600, OV["formants"], OV["f0"], 1.0, OV["duree"])
+    if int(g.sampling_frequency) != SR: g = call(g, "Resample", SR, 50)
+    a = g.values[0].astype(np.float32); f = int(0.01 * SR); a[:f] *= np.linspace(0, 1, f); a[-f:] *= np.linspace(1, 0, f)
+    return a
+def silences(a):
+    it = parselmouth.Sound(a.astype(np.float64), SR).to_intensity(time_step=0.005, minimum_pitch=100); v = it.values[0]; t = it.xs(); thr = v.max() - 32
+    out = []; st = None
+    for j, x in enumerate(v < thr):
+        if x and st is None: st = j
+        if not x and st is not None:
+            if t[j] - t[st] > 0.06: out.append((t[st], t[j]))
+            st = None
+    return out
+def say_ph(txt): return k.tokenizer.phonemize(txt.strip(), "fr-fr")
+def tts(ph): return trim(k.create(ph, voice=V, speed=SPEED, lang="fr-fr", is_phonemes=True)[0]).astype(np.float32)
+def level(ref, clip): return float(np.sqrt(np.mean(ref[np.abs(ref) > 0.01] ** 2)) / np.sqrt(np.mean(clip[np.abs(clip) > 0.005] ** 2)) * 0.95)
+def clause(txt, clip):
+    txt = txt.strip()
+    if "{OVE}" not in txt: return tts(say_ph(txt))
+    if txt.startswith("{OVE}"):  # OVE en tête : le mot, un souffle, puis la suite synthétisée
+        rest = tts(say_ph(txt[5:])); return np.concatenate([clip * level(rest, clip), np.zeros(int(0.045 * SR), np.float32), rest])
+    pre, post = txt.split("{OVE}", 1)  # OVE au milieu : suspens « … » remplacé par le mot
+    ph = say_ph(pre) + " … " + say_ph(post); a = tts(ph)
+    tp = len(tts(say_ph(pre) + " …")) / SR
+    s0, s1 = min(silences(a), key=lambda x: abs(x[0] - tp))
+    i0, i1 = int((s0 + 0.03) * SR), int((s1 - 0.015) * SR)
+    return np.concatenate([a[:i0], np.zeros(int(0.04 * SR), np.float32), clip * level(a, clip), np.zeros(int(0.03 * SR), np.float32), a[i1:]])
+def synth_greffe(say):
+    clip = ove_clip(); parts = [x for x in say.split(" ; ")]
+    out = []
+    for i, c in enumerate(parts):
+        out.append(clause(c + (" ;" if i < len(parts) - 1 else ""), clip))
+        if i < len(parts) - 1: out.append(np.zeros(int(0.22 * SR), np.float32))
+    return np.concatenate(out), "greffe"
+if OV.get("methode") == "greffe":
+    _synth = synth
+    synth = lambda say: synth_greffe(say) if "{OVE}" in say else _synth(say)
+
 man_p = os.path.join(OUT, "manifest.json")
 man = json.load(open(man_p)) if os.path.exists(man_p) else {}
 for sc in SCRIPT["scenes"]:
     if ONLY and sc["id"] not in ONLY: continue
     for l in sc["lines"]:
         key = f'{sc["id"]}-{l["id"]}'
-        h = hashlib.sha1(f'{V}|{SPEED}|{OVE_PH}|{OV["pause"]}|{l["say"]}'.encode()).hexdigest()[:10]
+        h = hashlib.sha1(f'{V}|{SPEED}|{json.dumps(OV, sort_keys=True)}|{l["say"]}'.encode()).hexdigest()[:10]
         path = os.path.join(OUT, f"{key}-{h}.wav")
         if not os.path.exists(path):
             a, cuts = synth(l["say"]); sf.write(path, a, SR)
-            print("synth", key, f"{len(a) / SR:.2f}s", ("OVE coupé à " + str(cuts)) if cuts else "", flush=True)
+            print("synth", key, f"{len(a) / SR:.2f}s", ("OVE : " + str(cuts)) if cuts else "", flush=True)
         man[key] = {"path": os.path.relpath(path, ROOT), "duration": round(sf.info(path).frames / SR, 3)}
 json.dump(man, open(man_p, "w"), indent=1)
 print("total", round(sum(v["duration"] for v in man.values()), 1), "s,", len(man), "répliques")
