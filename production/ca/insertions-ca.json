@@ -1,0 +1,15 @@
+[
+ {
+  "scene": "01-ouverture",
+  "in": 0.95,
+  "out": 17.19,
+  "fichier": "PJ01-logo-fondation-ove.jpg",
+  "entite": "Fondation OVE",
+  "raison": "Signature d’ouverture devant le Conseil d’administration.",
+  "traitement": "Logo vectorisé (couleurs mesurées sur le fichier), sur plaque blanche (charte) posée sur fond sombre.",
+  "animation": "Construction lettre à lettre (O, V, barres du E, soleil, FONDATION).",
+  "entree": "Plaque qui se pose en se défloutant.",
+  "sortie": "Volet des trois bandes.",
+  "reserves": ""
+ }
+]

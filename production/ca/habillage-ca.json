@@ -1,0 +1,17 @@
+{
+ "total": 42.93,
+ "events": [
+  {
+   "t": 0.1,
+   "kind": "souffle"
+  },
+  {
+   "t": 16.39,
+   "kind": "souffle"
+  },
+  {
+   "t": 25.726,
+   "kind": "eclosion"
+  }
+ ]
+}

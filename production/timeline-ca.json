@@ -1,0 +1,123 @@
+{
+ "scenes": [
+  {
+   "id": "01-ouverture",
+   "theme": "sombre",
+   "start": 0.0,
+   "duration": 17.19
+  },
+  {
+   "id": "06-proteger",
+   "theme": "sombre",
+   "start": 17.19,
+   "duration": 25.74
+  }
+ ],
+ "variants": {
+  "ca": {
+   "cues": {
+    "01-ouverture": {
+     "a": 2.4,
+     "b": 4.537,
+     "c": 8.276,
+     "end": 16.34
+    },
+    "06-proteger": {
+     "a": 0.7,
+     "b": 8.786,
+     "end": 17.741
+    }
+   },
+   "lines": [
+    {
+     "scene": "01-ouverture",
+     "id": "a",
+     "text": "Prévenir les atteintes à la probité.",
+     "start": 2.4,
+     "end": 4.177,
+     "wav": ".media/voice-ca/01-ouverture-a-7500c314bf.wav"
+    },
+    {
+     "scene": "01-ouverture",
+     "id": "b",
+     "text": "Pour la Fondation OVE, c’est d’abord une question de confiance.",
+     "start": 4.537,
+     "end": 7.916,
+     "wav": ".media/voice-ca/01-ouverture-b-8fdf1eb366.wav"
+    },
+    {
+     "scene": "01-ouverture",
+     "id": "c",
+     "text": "Cette présentation de la Direction juridique explique pourquoi une démarche structurée, inspirée de la loi Sapin 2, présente un intérêt stratégique.",
+     "start": 8.276,
+     "end": 16.34,
+     "wav": ".media/voice-ca/01-ouverture-c-e732debc7c.wav"
+    },
+    {
+     "scene": "06-proteger",
+     "id": "a",
+     "text": "Pour la Fondation OVE, appliquer les principes de la loi Sapin 2 ne consiste pas seulement à répondre à un environnement juridique.",
+     "start": 17.89,
+     "end": 25.116,
+     "wav": ".media/voice-ca/06-proteger-a-3a2326503b.wav"
+    },
+    {
+     "scene": "06-proteger",
+     "id": "b",
+     "text": "Il s’agit de protéger sa mission d’intérêt général, les personnes accompagnées, ses décideurs, ses collaborateurs, ses ressources et la confiance de ses partenaires.",
+     "start": 25.976,
+     "end": 34.931,
+     "wav": ".media/voice-ca/06-proteger-b-d6d579fd91.wav"
+    }
+   ],
+   "captions": [
+    {
+     "start": 2.4,
+     "end": 4.497,
+     "text": "Prévenir les atteintes à la probité."
+    },
+    {
+     "start": 4.537,
+     "end": 8.236,
+     "text": "Pour la Fondation OVE, c’est d’abord une question de confiance."
+    },
+    {
+     "start": 8.276,
+     "end": 12.35,
+     "text": "Cette présentation de la Direction juridique explique pourquoi une démarche"
+    },
+    {
+     "start": 12.39,
+     "end": 16.84,
+     "text": "structurée, inspirée de la loi Sapin 2, présente un intérêt stratégique."
+    },
+    {
+     "start": 17.89,
+     "end": 22.074,
+     "text": "Pour la Fondation OVE, appliquer les principes de la loi Sapin 2 ne consiste"
+    },
+    {
+     "start": 22.114,
+     "end": 25.616,
+     "text": "pas seulement à répondre à un environnement juridique."
+    },
+    {
+     "start": 25.976,
+     "end": 29.507,
+     "text": "Il s’agit de protéger sa mission d’intérêt général, les personnes"
+    },
+    {
+     "start": 29.547,
+     "end": 33.298,
+     "text": "accompagnées, ses décideurs, ses collaborateurs, ses ressources et la"
+    },
+    {
+     "start": 33.338,
+     "end": 35.431,
+     "text": "confiance de ses partenaires."
+    }
+   ]
+  }
+ },
+ "total": 42.93
+}

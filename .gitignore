@@ -3,3 +3,4 @@ snapshots/
 renders/*.log
 renders/.*
 renders/work-*
+__pycache__/

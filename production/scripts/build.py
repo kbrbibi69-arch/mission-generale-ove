@@ -878,25 +878,26 @@ def index_file(v):
 </html>
 """
 
-for v, proj in VARIANTS.items():
-    if v not in ONLY:
-        continue
-    TL = timeline_for(v)
-    DYN = v == "sobre"
-    os.makedirs(os.path.join(proj, "compositions", v), exist_ok=True)
-    if proj != ROOT:
-        link = os.path.join(proj, "assets")
-        if not os.path.islink(link): os.symlink(os.path.relpath(os.path.join(ROOT, "assets"), proj), link)
-        for f in ("hyperframes.json", "package.json"):
-            open(os.path.join(proj, f), "w").write(open(os.path.join(ROOT, f)).read())
-        open(os.path.join(proj, "meta.json"), "w").write(json.dumps({"id": "Mission Generale OVE - sans humour", "name": "Mission Generale OVE - sans humour"}, ensure_ascii=False, indent=2))
-    for i, s in enumerate(TL["scenes"]):
-        c = Cue(s["id"], v)
-        html, js = BUILDERS[s["id"]](c, v, s["duration"])
-        open(os.path.join(proj, "compositions", v, s["id"] + ".html"), "w").write(
-            scene_file(s["id"], s["duration"], html, js, i == 0, i == len(TL["scenes"]) - 1, s["start"], TL["total"]))
-    open(os.path.join(proj, "compositions", v, "sous-titres.html"), "w").write(captions_file(v))
-    open(os.path.join(proj, "index.html"), "w").write(index_file(v))
-    if v == "sobre":
-        json.dump(sorted(INS, key=lambda x: x["in"]), open(os.path.join(ROOT, "production", "insertions-sobre.json"), "w"), ensure_ascii=False, indent=1)
-print("ok", TL["total"])
+if __name__ == "__main__":  # importable par production/scripts/ca/build_ca.py (outils communs)
+    for v, proj in VARIANTS.items():
+        if v not in ONLY:
+            continue
+        TL = timeline_for(v)
+        DYN = v == "sobre"
+        os.makedirs(os.path.join(proj, "compositions", v), exist_ok=True)
+        if proj != ROOT:
+            link = os.path.join(proj, "assets")
+            if not os.path.islink(link): os.symlink(os.path.relpath(os.path.join(ROOT, "assets"), proj), link)
+            for f in ("hyperframes.json", "package.json"):
+                open(os.path.join(proj, f), "w").write(open(os.path.join(ROOT, f)).read())
+            open(os.path.join(proj, "meta.json"), "w").write(json.dumps({"id": "Mission Generale OVE - sans humour", "name": "Mission Generale OVE - sans humour"}, ensure_ascii=False, indent=2))
+        for i, s in enumerate(TL["scenes"]):
+            c = Cue(s["id"], v)
+            html, js = BUILDERS[s["id"]](c, v, s["duration"])
+            open(os.path.join(proj, "compositions", v, s["id"] + ".html"), "w").write(
+                scene_file(s["id"], s["duration"], html, js, i == 0, i == len(TL["scenes"]) - 1, s["start"], TL["total"]))
+        open(os.path.join(proj, "compositions", v, "sous-titres.html"), "w").write(captions_file(v))
+        open(os.path.join(proj, "index.html"), "w").write(index_file(v))
+        if v == "sobre":
+            json.dump(sorted(INS, key=lambda x: x["in"]), open(os.path.join(ROOT, "production", "insertions-sobre.json"), "w"), ensure_ascii=False, indent=1)
+    print("ok", TL["total"])

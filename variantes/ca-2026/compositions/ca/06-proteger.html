@@ -1,0 +1,171 @@
+<template>
+<style>
+@font-face { font-family: "Montserrat"; src: url("assets/fonts/Montserrat-VF.ttf") format("truetype"); font-weight: 100 900; }
+@font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-VF.ttf") format("truetype"); font-weight: 200 900; }
+#root { position: absolute; inset: 0; overflow: hidden; font-family: "Source Sans 3", sans-serif; color: #25282B; }
+#root .bg { position: absolute; inset: 0; background: #F6F6F2; }
+#root .bg.dark { background: #1F2326; }
+#root .abs { position: absolute; }
+#root .h1 { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 72px; line-height: 1.1; letter-spacing: -0.01em; }
+#root .h2 { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 52px; line-height: 1.15; letter-spacing: -0.01em; }
+#root .h3 { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 34px; line-height: 1.2; }
+#root .body { font-size: 30px; line-height: 1.35; color: #55595D; }
+#root .label { font-size: 22px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #5C6600; }
+#root .card { position: absolute; background: #FFFFFF; border-radius: 18px; box-shadow: 0 10px 30px rgba(37,40,43,0.08); }
+#root .card.top { border-top: 6px solid #B4C908; }
+#root .chip { display: inline-flex; align-items: center; gap: 12px; padding: 12px 22px; border-radius: 999px; background: #FFFFFF; border: 2px solid #D5D7D2; font-size: 26px; font-weight: 600; color: #25282B; white-space: nowrap; }
+#root .chip .ic { width: 30px; height: 30px; color: #5C6600; }
+#root .badge { width: 84px; height: 84px; border-radius: 50%; background: #EEF3C4; color: #5C6600; display: flex; align-items: center; justify-content: center; }
+#root .ic { display: block; }
+#root .row { display: flex; gap: 20px; align-items: center; }
+#root .marker { position: absolute; left: 192px; top: 108px; display: flex; align-items: center; gap: 18px; }
+#root .marker .mb { display: flex; flex-direction: column; gap: 5px; }
+#root .marker .mb i { display: block; height: 7px; border-radius: 4px; background: #B4C908; }
+#root .marker .mb i:nth-child(2) { background: #DCE58A; }
+#root .marker .mb i:nth-child(3) { background: #878787; }
+#root .marker .ml { font-size: 22px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #6B6F72; }
+#root .marker.light .ml { color: #C9CCCF; }
+#root .bands { position: absolute; inset: 0; pointer-events: none; z-index: 50; }
+#root .bands i { position: absolute; left: 0; width: 100%; height: 33.6%; display: block; }
+#root .bands i:nth-child(1) { top: 0; background: #B4C908; }
+#root .bands i:nth-child(2) { top: 33.2%; background: #DCE58A; }
+#root .bands i:nth-child(3) { top: 66.4%; background: #878787; }
+#root .num { display: inline-flex; align-items: center; justify-content: center; width: 54px; height: 54px; border-radius: 50%; background: #B4C908; color: #25282B; font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 26px; flex: none; }
+
+#root .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#root .wi, #root .ch { display: inline-block; }
+#root .amb { position: absolute; right: -260px; top: 90px; width: 1100px; height: 620px; transform: rotate(-12deg); pointer-events: none; }
+#root .amb i { position: absolute; left: 0; height: 130px; border-radius: 65px; display: block; }
+#root .amb i:nth-child(1) { top: 0; width: 1100px; background: rgba(180,201,8,0.09); }
+#root .amb i:nth-child(2) { top: 175px; left: 160px; width: 900px; background: rgba(220,229,138,0.20); }
+#root .amb i:nth-child(3) { top: 350px; left: 320px; width: 700px; background: rgba(135,135,135,0.07); }
+#root .amb.dk i:nth-child(1) { background: rgba(180,201,8,0.10); }
+#root .amb.dk i:nth-child(2) { background: rgba(220,229,138,0.06); }
+#root .amb.dk i:nth-child(3) { background: rgba(255,255,255,0.04); }
+#root .dots { position: absolute; left: -60px; top: -60px; width: 2040px; height: 1200px; background-image: radial-gradient(rgba(37,40,43,0.07) 1.6px, transparent 1.8px); background-size: 28px 28px; pointer-events: none; }
+#root .dots.dk { background-image: radial-gradient(rgba(255,255,255,0.06) 1.6px, transparent 1.8px); }
+#root .prog { position: absolute; left: 0; top: 0; width: 1920px; height: 6px; background: rgba(135,135,135,0.16); z-index: 40; }
+#root .prog i { position: absolute; left: 0; top: 0; width: 1920px; height: 6px; background: #B4C908; display: block; transform-origin: left center; }
+#root .ring { position: absolute; border-radius: 50%; border: 3px solid #B4C908; pointer-events: none; opacity: 0; }
+
+#root { --vert:#B4C908; --vclair:#DCE58A; --vtexte:#5C6600; --encre:#25282B; --nuit:#1F2326; --gris:#878787; }
+#root .bg.dark { background: radial-gradient(120% 90% at 50% 42%, #2A2F33 0%, #1F2326 55%, #181B1E 100%); }
+#root .dk, #root .dk .h1, #root .dk .h2 { color: #FFFFFF; }
+#root .hero { font-family: "Montserrat", sans-serif; font-weight: 700; letter-spacing: -0.015em; line-height: 1.05; }
+#root .kicker { font-family: "Source Sans 3", sans-serif; font-weight: 700; font-size: 30px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--vert); }
+#root .pill { display: inline-flex; align-items: center; gap: 16px; padding: 14px 30px; border-radius: 999px; border: 2px solid rgba(255,255,255,0.28); color: #FFFFFF; font-size: 32px; font-weight: 600; white-space: nowrap; background: rgba(255,255,255,0.04); }
+#root .pill .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--vert); box-shadow: 0 0 18px rgba(180,201,8,0.8); }
+#root .acc { color: var(--vert); }
+#root .glow { position: absolute; border-radius: 50%; pointer-events: none; background: radial-gradient(circle, rgba(180,201,8,0.22) 0%, rgba(180,201,8,0.0) 65%); }
+#root .beam { position: absolute; height: 120px; border-radius: 60px; pointer-events: none; }
+#root .wb { display: inline-block; }
+</style>
+<div id="root" data-composition-id="06-proteger" data-width="1920" data-height="1080" data-duration="25.74">
+  <div id="c06-scene" class="clip" data-start="0" data-duration="25.74" data-track-index="0" style="position:absolute;inset:0">
+  <div class="bg dark"></div>
+  <div class="c06-world abs" style="inset:0"><div class="dots dk"></div><div class="amb dk c06-amb"><i></i><i></i><i></i></div></div>
+  
+  <div class="c06-content dk" style="position:absolute;inset:0">
+  <div class="c06-cam" style="position:absolute;inset:0">
+  <div class="glow c06-glow" style="left:440px;top:90px;width:1040px;height:1040px;opacity:0"></div>
+  <div class="abs kicker c06-k" style="left:160px;top:330px;width:1600px;text-align:center">Pour la Fondation OVE · les principes de la loi Sapin 2</div>
+  <div class="abs hero c06-t1" style="left:160px;top:410px;width:1600px;text-align:center;font-size:92px">Plus qu’une réponse <span style="color:#878787">juridique</span></div>
+  <div class="abs kicker c06-k2" style="left:160px;top:96px;width:1600px;text-align:center;opacity:0">Au-delà de la conformité</div>
+  <svg class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080"><line class="c06-ln" x1="960" y1="610" x2="687" y2="363" pathLength="1" stroke="#B4C908" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="1" stroke-dashoffset="1"/><line class="c06-ln" x1="960" y1="610" x2="1232" y2="363" pathLength="1" stroke="#B4C908" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="1" stroke-dashoffset="1"/><line class="c06-ln" x1="960" y1="610" x2="1505" y2="610" pathLength="1" stroke="#B4C908" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="1" stroke-dashoffset="1"/><line class="c06-ln" x1="960" y1="610" x2="1232" y2="857" pathLength="1" stroke="#B4C908" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="1" stroke-dashoffset="1"/><line class="c06-ln" x1="960" y1="610" x2="688" y2="857" pathLength="1" stroke="#B4C908" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="1" stroke-dashoffset="1"/><line class="c06-ln" x1="960" y1="610" x2="415" y2="610" pathLength="1" stroke="#B4C908" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+  <div class="abs c06-core" style="left:770px;top:420px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle at 50% 40%, #2E3438 0%, #22272A 70%);border:4px solid #B4C908;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;box-shadow:0 0 70px rgba(180,201,8,0.35);opacity:0">
+    <span style="color:#B4C908"><svg class="ic " width="104" height="104" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M24 6l14 5v11c0 9-6 16-14 20-8-4-14-11-14-20V11z"/><path pathLength="1" d="M17 24l5 5 9-10"/></svg></span>
+    <span class="hero c06-hero" style="font-size:66px;color:#fff">Protéger</span></div>
+  <div class="ring c06-ring" style="left:770px;top:420px;width:380px;height:380px;box-sizing:border-box"></div>
+  <div class="abs c06-it0" style="left:259px;top:317px;width:470px;height:92px;display:flex;align-items:center;gap:18px;flex-direction:row-reverse;text-align:right;">
+    <div style="flex:none;width:84px;height:84px;border-radius:50%;background:#B4C908;color:#1F2326;display:flex;align-items:center;justify-content:center"><svg class="ic " width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M12 42V6"/><path pathLength="1" d="M12 8h22l-4 7 4 7H12"/></svg></div>
+    <div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:34px;line-height:1.12;color:#fff">Mission d’intérêt général</div></div>
+  <div class="abs c06-it1" style="left:1190px;top:317px;width:470px;height:92px;display:flex;align-items:center;gap:18px;">
+    <div style="flex:none;width:84px;height:84px;border-radius:50%;background:#B4C908;color:#1F2326;display:flex;align-items:center;justify-content:center"><svg class="ic " width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M24 22c-2-4-9-4-9 1 0 4 9 9 9 9s9-5 9-9c0-5-7-5-9-1z"/><path pathLength="1" d="M6 36h8l8 4h10l10-6"/></svg></div>
+    <div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:34px;line-height:1.12;color:#fff">Personnes accompagnées</div></div>
+  <div class="abs c06-it2" style="left:1463px;top:564px;width:360px;height:92px;display:flex;align-items:center;gap:18px;">
+    <div style="flex:none;width:84px;height:84px;border-radius:50%;background:#B4C908;color:#1F2326;display:flex;align-items:center;justify-content:center"><svg class="ic " width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect pathLength="1" x="9" y="23" width="30" height="5" rx="2"/><path pathLength="1" d="M13 28v10M35 28v10"/><circle pathLength="1" cx="16" cy="14" r="3.5"/><circle pathLength="1" cx="24" cy="12" r="3.5"/><circle pathLength="1" cx="32" cy="14" r="3.5"/></svg></div>
+    <div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:34px;line-height:1.12;color:#fff">Décideurs</div></div>
+  <div class="abs c06-it3" style="left:1190px;top:811px;width:360px;height:92px;display:flex;align-items:center;gap:18px;">
+    <div style="flex:none;width:84px;height:84px;border-radius:50%;background:#B4C908;color:#1F2326;display:flex;align-items:center;justify-content:center"><svg class="ic " width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle pathLength="1" cx="17" cy="17" r="5"/><path pathLength="1" d="M8 37c0-6 4-10 9-10s9 4 9 10"/><circle pathLength="1" cx="32" cy="18" r="4"/><path pathLength="1" d="M29 27c6-1 11 3 11 10"/></svg></div>
+    <div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:34px;line-height:1.12;color:#fff">Collaborateurs</div></div>
+  <div class="abs c06-it4" style="left:370px;top:811px;width:360px;height:92px;display:flex;align-items:center;gap:18px;flex-direction:row-reverse;text-align:right;">
+    <div style="flex:none;width:84px;height:84px;border-radius:50%;background:#B4C908;color:#1F2326;display:flex;align-items:center;justify-content:center"><svg class="ic " width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><ellipse pathLength="1" cx="24" cy="14" rx="12" ry="5"/><path pathLength="1" d="M12 14v8c0 3 5 5 12 5s12-2 12-5v-8M12 22v8c0 3 5 5 12 5s12-2 12-5v-8"/></svg></div>
+    <div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:34px;line-height:1.12;color:#fff">Ressources</div></div>
+  <div class="abs c06-it5" style="left:-13px;top:564px;width:470px;height:92px;display:flex;align-items:center;gap:18px;flex-direction:row-reverse;text-align:right;">
+    <div style="flex:none;width:84px;height:84px;border-radius:50%;background:#B4C908;color:#1F2326;display:flex;align-items:center;justify-content:center"><svg class="ic " width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M4 20l8-6 8 3 6-3 8 2 10 6"/><path pathLength="1" d="M12 14v14l10 9c2 2 5 0 4-2l4 3c2 1 4-1 3-3l2 1c2 1 4-2 2-4l-9-9"/></svg></div>
+    <div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:34px;line-height:1.12;color:#fff">Confiance des partenaires</div></div>
+  </div>
+  </div>
+  <div class="bands c06-bands" data-layout-allow-occlusion data-layout-allow-overlap><i data-layout-allow-occlusion data-layout-allow-overlap></i><i data-layout-allow-occlusion data-layout-allow-overlap></i><i data-layout-allow-occlusion data-layout-allow-overlap></i></div>
+  </div>
+</div>
+<script>
+(() => {
+  const tl = gsap.timeline({ paused: true });
+
+  const q = (s) => document.querySelectorAll(s);
+  const rise0 = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, y: o.y ?? 28 }, { opacity: 1, y: 0, duration: o.d ?? 0.7, ease: "power3.out", stagger: o.st ?? 0, immediateRender: o.ir ?? true }, t);
+  const slide0 = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, x: o.x ?? -36 }, { opacity: 1, x: 0, duration: o.d ?? 0.7, ease: "power3.out", stagger: o.st ?? 0 }, t);
+  const pop0 = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, scale: o.s ?? 0.88 }, { opacity: 1, scale: 1, duration: o.d ?? 0.65, ease: "back.out(1.6)", stagger: o.st ?? 0 }, t);
+  const fade = (s, t, o = {}) => tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: o.d ?? 0.6, ease: "power1.out", stagger: o.st ?? 0 }, t);
+  const draw = (s, t, d = 1) => tl.fromTo(s, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut" }, t);
+  const count = (sel, to, t, d = 1.6) => { const el = document.querySelector(sel); const o = { v: 0 };
+    tl.fromTo(o, { v: 0 }, { v: to, duration: d, ease: "power2.out", onUpdate: () => { el.textContent = Math.round(o.v).toLocaleString("fr-FR").replace(/\s/g, "\u202f"); } }, t); };
+
+
+  const ink = (s, t) => { const sel = s.split(",").map((x) => x.trim() + " .ic > *").join(", "); const els = document.querySelectorAll(sel);
+    if (els.length) tl.fromTo(els, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, ease: "power2.inOut", stagger: 0.03 }, t + 0.12); };
+  const rise = (s, t, o = {}) => { rise0(s, t, { ...o, d: o.d ?? 0.75 }); ink(s, t); };
+  const pop = (s, t, o = {}) => { pop0(s, t, o); ink(s, t); };
+  const slide = (s, t, o = {}) => { slide0(s, t, o); ink(s, t); };
+  const title = (s, t) => { q(s).forEach((el) => { if (!el.dataset.split) { el.dataset.split = "1";
+      el.innerHTML = el.textContent.trim().split(/\s+/).map((w) => '<span class="w"><span class="wi">' + w + "</span></span>").join(" "); } });
+    tl.fromTo(s + " .wi", { yPercent: 115, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.9, ease: "power4.out", stagger: 0.07 }, t); };
+  const spell = (s, t, st = 0.04) => { q(s).forEach((el) => { if (!el.dataset.split) { el.dataset.split = "1";
+      el.innerHTML = [...el.textContent].map((ch) => '<span class="ch">' + (ch === " " ? "&nbsp;" : ch) + "</span>").join(""); } });
+    tl.fromTo(s + " .ch", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out", stagger: st }, t); };
+  const ring = (s, t) => { tl.set(s, { opacity: 0.75, scale: 1 }, t); tl.to(s, { opacity: 0, scale: 1.7, duration: 1.3, ease: "power2.out" }, t); };
+  const float = (s, t, end, amp = 6) => { const n = Math.max(0, Math.floor((end - t) / 2.4) - 1);
+    if (n > 0) tl.fromTo(s, { y: 0 }, { y: -amp, duration: 2.4, ease: "sine.inOut", yoyo: true, repeat: n, immediateRender: false, stagger: 0.3 }, t); };
+
+
+  // titres : chaque mot se défloute (6 px → 0) puis reste immobile
+  const words = (s, t, st = 0.067, d = 0.32) => { q(s).forEach((el) => { if (!el.dataset.split) { el.dataset.split = "1";
+      const walk = (n) => [...n.childNodes].forEach((c) => { if (c.nodeType === 3) { const f = document.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach((w) => { if (!w) return; if (/^\s+$/.test(w)) f.append(w); else { const sp = document.createElement("span"); sp.className = "wb"; sp.textContent = w; f.append(sp); } });
+        c.replaceWith(f); } else if (c.nodeType === 1 && !c.classList.contains("wb")) walk(c); }); walk(el); } });
+    tl.fromTo(s + " .wb", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: d, ease: "power2.out", stagger: st }, t); };
+  const blurIn = (s, t, d = 0.45, o = {}) => tl.fromTo(s, { opacity: 0, filter: "blur(10px)", scale: o.s ?? 1.04 }, { opacity: 1, filter: "blur(0px)", scale: 1, duration: d, ease: "expo.out", stagger: o.st ?? 0 }, t);
+  const blurOut = (s, t, d = 0.22) => tl.to(s, { opacity: 0, filter: "blur(8px)", duration: d, ease: "power2.in" }, t);
+  const land = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, y: o.y ?? 26, filter: "blur(4px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: o.d ?? 0.7, ease: "expo.out", stagger: o.st ?? 0 }, t);
+
+    tl.fromTo(".c06-amb", { x: 0, y: 0 }, { x: -90, y: 24, duration: 25.74, ease: "none" }, 0);
+  tl.fromTo(".c06-world .dots", { x: 0 }, { x: -28, duration: 25.74, ease: "none" }, 0);
+  land(".c06-k", 0.70, { y: 14 });
+  words(".c06-t1", 1.97, 0.08, 0.36);
+  tl.to(".c06-t1 .wb:last-child", { opacity: 0.35, duration: 0.6, ease: "power2.inOut" }, 7.37);
+  blurOut(".c06-k, .c06-t1", 8.24, 0.25);
+  tl.fromTo(".c06-core", { opacity: 0, scale: 0.6, filter: "blur(12px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.9, ease: "expo.out" }, 8.54);
+  tl.fromTo(".c06-glow", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 1.4, ease: "power2.out" }, 8.54);
+  ring(".c06-ring", 8.89);
+  land(".c06-k2", 8.99, { y: 12 });
+  draw(".c06-ln:nth-of-type(1)", 9.74, 0.5);
+  tl.fromTo(".c06-it0", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 9.99);
+  draw(".c06-ln:nth-of-type(2)", 11.43, 0.5);
+  tl.fromTo(".c06-it1", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 11.68);
+  draw(".c06-ln:nth-of-type(3)", 12.95, 0.5);
+  tl.fromTo(".c06-it2", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 13.20);
+  draw(".c06-ln:nth-of-type(4)", 13.76, 0.5);
+  tl.fromTo(".c06-it3", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 14.01);
+  draw(".c06-ln:nth-of-type(5)", 14.84, 0.5);
+  tl.fromTo(".c06-it4", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 15.09);
+  draw(".c06-ln:nth-of-type(6)", 15.77, 0.5);
+  tl.fromTo(".c06-it5", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 16.02);
+  ring(".c06-ring", 17.34);
+  tl.to(".c06-glow", { scale: 1.18, duration: 1.2, ease: "power2.out" }, 17.34);
+  tl.to(".c06-core", { boxShadow: "0 0 120px rgba(180,201,8,0.55)", duration: 1.2, ease: "power2.out" }, 17.34);
+  tl.fromTo(".c06-bands i", { xPercent: 0 }, { xPercent: 101, duration: 0.6, ease: "power3.inOut", stagger: 0.07 }, 0.04);
+  window.__timelines["06-proteger"] = tl;
+})();
+</script>
+</template>
