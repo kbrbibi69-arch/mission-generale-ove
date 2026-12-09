@@ -48,8 +48,8 @@
 #root .prog i { position: absolute; left: 0; top: 0; width: 1920px; height: 6px; background: #B4C908; display: block; transform-origin: left center; }
 #root .ring { position: absolute; border-radius: 50%; border: 3px solid #B4C908; pointer-events: none; opacity: 0; }
 </style>
-<div id="root" data-composition-id="02-fondation" data-width="1920" data-height="1080" data-duration="23.98">
-  <div id="s02-scene" class="clip" data-start="0" data-duration="23.98" data-track-index="0" style="position:absolute;inset:0">
+<div id="root" data-composition-id="02-fondation" data-width="1920" data-height="1080" data-duration="24.23">
+  <div id="s02-scene" class="clip" data-start="0" data-duration="24.23" data-track-index="0" style="position:absolute;inset:0">
   <div class="bg"></div>
   <div class="dots s02-dots"></div><div class="amb"><i class="s02-a1"></i><i class="s02-a2"></i><i class="s02-a3"></i></div>
   <div class="s02-content" style="position:absolute;inset:0">
@@ -125,50 +125,50 @@
   const float = (s, t, end, amp = 6) => { const n = Math.max(0, Math.floor((end - t) / 2.4) - 1);
     if (n > 0) tl.fromTo(s, { y: 0 }, { y: -amp, duration: 2.4, ease: "sine.inOut", yoyo: true, repeat: n, immediateRender: false, stagger: 0.3 }, t); };
 
-  tl.fromTo(".s02-dots", { y: 0 }, { y: -56, duration: 23.98, ease: "none" }, 0);
-  tl.fromTo(".s02-a1", { x: 60 }, { x: -150, duration: 23.98, ease: "none" }, 0);
-  tl.fromTo(".s02-a2", { x: 30 }, { x: -100, duration: 23.98, ease: "none" }, 0);
-  tl.fromTo(".s02-a3", { x: 0 }, { x: -60, duration: 23.98, ease: "none" }, 0);
-  tl.fromTo(".s02-content", { scale: 1 }, { scale: 1.02, transformOrigin: "50% 45%", duration: 23.98, ease: "sine.inOut" }, 0);
-  title(".s02-title", 3.99);
-  rise(".s02-card0", 7.97, { y: 40 });
-  count(".s02-n0", 280, 8.12);
-  tl.fromTo(".s02-u0", { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: "power2.out" }, 8.27);
-  rise(".s02-card1", 12.12, { y: 40 });
-  count(".s02-n1", 2500, 12.27);
-  tl.fromTo(".s02-u1", { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: "power2.out" }, 12.42);
-  rise(".s02-card2", 15.31, { y: 40 });
-  count(".s02-n2", 6000, 15.46);
-  tl.fromTo(".s02-u2", { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: "power2.out" }, 15.61);
-  rise(".s02-card3", 20.73, { y: 40 });
-  count(".s02-n3", 15, 20.88);
-  tl.fromTo(".s02-u3", { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: "power2.out" }, 21.03);
-  rise(".s02-g", 19.213, { st: 0.35, y: 18 });
+  tl.fromTo(".s02-dots", { y: 0 }, { y: -56, duration: 24.23, ease: "none" }, 0);
+  tl.fromTo(".s02-a1", { x: 60 }, { x: -150, duration: 24.23, ease: "none" }, 0);
+  tl.fromTo(".s02-a2", { x: 30 }, { x: -100, duration: 24.23, ease: "none" }, 0);
+  tl.fromTo(".s02-a3", { x: 0 }, { x: -60, duration: 24.23, ease: "none" }, 0);
+  tl.fromTo(".s02-content", { scale: 1 }, { scale: 1.02, transformOrigin: "50% 45%", duration: 24.23, ease: "sine.inOut" }, 0);
+  title(".s02-title", 4.24);
+  rise(".s02-card0", 8.22, { y: 40 });
+  count(".s02-n0", 280, 8.37);
+  tl.fromTo(".s02-u0", { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: "power2.out" }, 8.52);
+  rise(".s02-card1", 12.36, { y: 40 });
+  count(".s02-n1", 2500, 12.51);
+  tl.fromTo(".s02-u1", { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: "power2.out" }, 12.66);
+  rise(".s02-card2", 15.56, { y: 40 });
+  count(".s02-n2", 6000, 15.71);
+  tl.fromTo(".s02-u2", { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: "power2.out" }, 15.86);
+  rise(".s02-card3", 20.98, { y: 40 });
+  count(".s02-n3", 15, 21.13);
+  tl.fromTo(".s02-u3", { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: "power2.out" }, 21.28);
+  rise(".s02-g", 19.459, { st: 0.35, y: 18 });
   title(".s02-ht", 0.55);
   tl.fromTo(".s02-hl", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "power2.out" }, 1.05);
   tl.fromTo(".s02-ph", { clipPath: "inset(0% 100% 0% 0% round 24px)" }, { clipPath: "inset(0% 0% 0% 0% round 24px)", duration: 1.0, ease: "power3.inOut" }, 0.25);
   tl.fromTo(".s02-cam", { x: 70, scale: 1.04, transformOrigin: "567px 187px" }, { x: 0, scale: 1.04, duration: 1.0, ease: "power3.out" }, 0.25);
-  tl.fromTo(".s02-cam", { scale: 1.04 }, { scale: 1.2, duration: 2.39, ease: "sine.inOut", immediateRender: false }, 1.25);
+  tl.fromTo(".s02-cam", { scale: 1.04 }, { scale: 1.2, duration: 2.64, ease: "sine.inOut", immediateRender: false }, 1.25);
   ring(".s02-lr", 1.00); ring(".s02-lr2", 1.40);
   tl.fromTo(".s02-full", { opacity: 1 }, { opacity: 0, duration: 0.8, ease: "power1.inOut" }, 1.95);
   tl.fromTo(".s02-sk i", { xPercent: -110 }, { xPercent: 0, duration: 0.9, ease: "power3.out", stagger: 0.12 }, 1.95);
-  tl.fromTo(".s02-sk", { x: 0 }, { x: 40, duration: 1.69, ease: "sine.inOut" }, 1.95);
-  tl.to(".s02-ph", { clipPath: "inset(0% 0% 0% 100% round 24px)", duration: 0.7, ease: "power3.inOut" }, 3.64);
-  tl.to(".s02-cam", { x: -150, duration: 0.7, ease: "power3.in" }, 3.64);
-  tl.to(".s02-ht .wi", { yPercent: -115, opacity: 0, duration: 0.5, ease: "power3.in", stagger: 0.03 }, 3.64);
-  tl.to(".s02-hl", { scaleX: 0, transformOrigin: "right center", duration: 0.4, ease: "power2.in" }, 3.64);
-  tl.set(".s02-hero", { opacity: 0 }, 4.39);
-  tl.to(".s02-title, .s02-card0, .s02-card1, .s02-card2, .s02-u0, .s02-u1, .s02-u2", { opacity: 0, y: -24, duration: 0.5, ease: "power2.in", stagger: 0.04 }, 17.19);
+  tl.fromTo(".s02-sk", { x: 0 }, { x: 40, duration: 1.94, ease: "sine.inOut" }, 1.95);
+  tl.to(".s02-ph", { clipPath: "inset(0% 0% 0% 100% round 24px)", duration: 0.7, ease: "power3.inOut" }, 3.89);
+  tl.to(".s02-cam", { x: -150, duration: 0.7, ease: "power3.in" }, 3.89);
+  tl.to(".s02-ht .wi", { yPercent: -115, opacity: 0, duration: 0.5, ease: "power3.in", stagger: 0.03 }, 3.89);
+  tl.to(".s02-hl", { scaleX: 0, transformOrigin: "right center", duration: 0.4, ease: "power2.in" }, 3.89);
+  tl.set(".s02-hero", { opacity: 0 }, 4.64);
+  tl.to(".s02-title, .s02-card0, .s02-card1, .s02-card2, .s02-u0, .s02-u1, .s02-u2", { opacity: 0, y: -24, duration: 0.5, ease: "power2.in", stagger: 0.04 }, 17.44);
   const mtEl = document.querySelector(".s02-mt"); const mt = { a: 0, b: 0, c: 0 };
   const mtClip = () => { mtEl.style.clipPath = `polygon(-2% -2%, ${mt.a}% -2%, ${mt.a}% 33.4%, ${mt.b}% 33.4%, ${mt.b}% 66.7%, ${mt.c}% 66.7%, ${mt.c}% 102%, -2% 102%)`; };
   mtClip();
-  tl.fromTo(mt, { a: 0 }, { a: 102, duration: 0.85, ease: "power3.out", onUpdate: mtClip }, 17.59);
-  tl.fromTo(mt, { b: 0 }, { b: 102, duration: 0.85, ease: "power3.out", onUpdate: mtClip, immediateRender: false }, 17.71);
-  tl.fromTo(mt, { c: 0 }, { c: 102, duration: 0.85, ease: "power3.out", onUpdate: mtClip, immediateRender: false }, 17.83);
-  tl.fromTo(".s02-ri", { x: 0, scale: 1.05, transformOrigin: "50% 50%" }, { x: -22, scale: 1.05, duration: 6.34, ease: "none" }, 17.59);
+  tl.fromTo(mt, { a: 0 }, { a: 102, duration: 0.85, ease: "power3.out", onUpdate: mtClip }, 17.84);
+  tl.fromTo(mt, { b: 0 }, { b: 102, duration: 0.85, ease: "power3.out", onUpdate: mtClip, immediateRender: false }, 17.96);
+  tl.fromTo(mt, { c: 0 }, { c: 102, duration: 0.85, ease: "power3.out", onUpdate: mtClip, immediateRender: false }, 18.08);
+  tl.fromTo(".s02-ri", { x: 0, scale: 1.05, transformOrigin: "50% 50%" }, { x: -22, scale: 1.05, duration: 6.34, ease: "none" }, 17.84);
   tl.fromTo(".s02-bands i", { xPercent: 0 }, { xPercent: 101, duration: 0.6, ease: "power3.inOut", stagger: 0.07 }, 0.04);
-  tl.fromTo(".s02-bands i", { xPercent: -101 }, { xPercent: 0, duration: 0.5, ease: "power3.inOut", stagger: 0.06, immediateRender: false }, 23.18);
-  tl.set(".s02-content", { opacity: 0 }, 23.84);
+  tl.fromTo(".s02-bands i", { xPercent: -101 }, { xPercent: 0, duration: 0.5, ease: "power3.inOut", stagger: 0.06, immediateRender: false }, 23.43);
+  tl.set(".s02-content", { opacity: 0 }, 24.09);
   window.__timelines["02-fondation"] = tl;
 })();
 </script>

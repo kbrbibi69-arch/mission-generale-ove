@@ -60,8 +60,8 @@
 #root .beam { position: absolute; height: 120px; border-radius: 60px; pointer-events: none; }
 #root .wb { display: inline-block; }
 </style>
-<div id="root" data-composition-id="01-ouverture" data-width="1920" data-height="1080" data-duration="15.91">
-  <div id="c01-scene" class="clip" data-start="0" data-duration="15.91" data-track-index="0" style="position:absolute;inset:0">
+<div id="root" data-composition-id="01-ouverture" data-width="1920" data-height="1080" data-duration="16.03">
+  <div id="c01-scene" class="clip" data-start="0" data-duration="16.03" data-track-index="0" style="position:absolute;inset:0">
   <div class="bg dark"></div>
   <div class="c01-world abs" style="inset:0"><div class="dots dk"></div><div class="amb dk c01-amb"><i></i><i></i><i></i></div></div>
   
@@ -128,8 +128,8 @@
   const blurOut = (s, t, d = 0.22) => tl.to(s, { opacity: 0, filter: "blur(8px)", duration: d, ease: "power2.in" }, t);
   const land = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, y: o.y ?? 26, filter: "blur(4px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: o.d ?? 0.7, ease: "expo.out", stagger: o.st ?? 0 }, t);
 
-    tl.fromTo(".c01-amb", { x: 0, y: 0 }, { x: -90, y: 24, duration: 15.91, ease: "none" }, 0);
-  tl.fromTo(".c01-world .dots", { x: 0 }, { x: -28, duration: 15.91, ease: "none" }, 0);
+    tl.fromTo(".c01-amb", { x: 0, y: 0 }, { x: -90, y: 24, duration: 16.03, ease: "none" }, 0);
+  tl.fromTo(".c01-world .dots", { x: 0 }, { x: -28, duration: 16.03, ease: "none" }, 0);
   blurIn(".c01-glow", 0.6, 2.2, { s: 0.8 });
   land(".c01-plate", 0.95, { y: 30, d: 0.9 });
   tl.fromTo(".c01-logo .g-o", { scale: 0, rotation: -120, transformOrigin: "50% 50%" }, { scale: 1, rotation: 0, duration: 0.8, ease: "back.out(1.5)" }, 1.15);
@@ -140,16 +140,16 @@
   tl.fromTo(".c01-logo .g-texte path", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out", stagger: 0.035 }, 2.09);
   blurIn(".c01-badge .pill", 1.9, 0.6);
   words(".c01-title", 2.20, 0.09, 0.38);
-  tl.fromTo(".c01-line", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "expo.out" }, 6.36);
-  words(".c01-sub", 6.51);
-  land(".c01-k0", 11.00);
-  land(".c01-k1", 12.08);
-  land(".c01-k2", 14.13);
-  tl.fromTo(".c01-glow", { scale: 1 }, { scale: 1.12, duration: 1.6, ease: "power2.inOut", yoyo: true, repeat: 1, immediateRender: false }, 6.86);
+  tl.fromTo(".c01-line", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "expo.out" }, 6.46);
+  words(".c01-sub", 6.61);
+  land(".c01-k0", 11.11);
+  land(".c01-k1", 12.19);
+  land(".c01-k2", 14.25);
+  tl.fromTo(".c01-glow", { scale: 1 }, { scale: 1.12, duration: 1.6, ease: "power2.inOut", yoyo: true, repeat: 1, immediateRender: false }, 6.96);
   tl.fromTo(".c01-bands i", { xPercent: -101 }, { xPercent: 0, duration: 0.6, ease: "power3.inOut", stagger: 0.08 }, 0.1);
   tl.fromTo(".c01-bands i", { xPercent: 0 }, { xPercent: 101, duration: 0.65, ease: "power3.inOut", stagger: 0.08, immediateRender: false }, 1.05);
-  tl.fromTo(".c01-bands i", { xPercent: -101 }, { xPercent: 0, duration: 0.5, ease: "power3.inOut", stagger: 0.06, immediateRender: false }, 15.11);
-  tl.set(".c01-content", { opacity: 0 }, 15.77);
+  tl.fromTo(".c01-bands i", { xPercent: -101 }, { xPercent: 0, duration: 0.5, ease: "power3.inOut", stagger: 0.06, immediateRender: false }, 15.23);
+  tl.set(".c01-content", { opacity: 0 }, 15.89);
   window.__timelines["01-ouverture"] = tl;
 })();
 </script>
