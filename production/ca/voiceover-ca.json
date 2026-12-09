@@ -3,18 +3,9 @@
  "voice": "ff_siwis",
  "speed": 1.18,
  "ove": {
-  "methode": "greffe",
-  "source": "production/enregistrement/voix-ove-utilisateur.m4a",
-  "extrait": [
-   0.5,
-   1.94
-  ],
-  "formants": 1.2,
-  "f0": 205,
-  "duree": 0.6,
-  "o": "ˈɔv",
-  "e": "ˈø",
-  "pause": 0.12
+  "methode": "flux",
+  "phonemes": "ˈɔvə",
+  "note": "OVE dit d'un seul tenant par la narratrice : O ouvert accentué, v, E bref et léger (ni muet ni « é »)."
  },
  "scenes": [
   {

@@ -1,52 +1,52 @@
 {
- "total": 281.45,
+ "total": 277.23,
  "events": [
   {
    "t": 0.1,
    "kind": "souffle"
   },
   {
-   "t": 15.66,
+   "t": 15.11,
    "kind": "souffle"
   },
   {
-   "t": 40.19,
+   "t": 39.09,
    "kind": "souffle"
   },
   {
-   "t": 87.98,
+   "t": 84.23,
    "kind": "souffle"
   },
   {
-   "t": 119.55,
+   "t": 115.8,
    "kind": "souffle"
   },
   {
-   "t": 137.91,
+   "t": 134.16,
    "kind": "souffle"
   },
   {
-   "t": 146.964,
+   "t": 142.745,
    "kind": "eclosion"
   },
   {
-   "t": 155.79,
+   "t": 151.57,
    "kind": "souffle"
   },
   {
-   "t": 182.03,
+   "t": 177.81,
    "kind": "souffle"
   },
   {
-   "t": 212.3,
+   "t": 208.08,
    "kind": "souffle"
   },
   {
-   "t": 238.9,
+   "t": 234.68,
    "kind": "souffle"
   },
   {
-   "t": 266.671,
+   "t": 262.451,
    "kind": "eclosion"
   }
  ]

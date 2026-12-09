@@ -14,7 +14,7 @@ OUT = os.path.join(ROOT, ".media", "voice-ca"); os.makedirs(OUT, exist_ok=True)
 cache = os.path.expanduser("~/.cache/hyperframes/tts")
 k = Kokoro(os.path.join(cache, "models", "kokoro-v1.0.onnx"), os.path.join(cache, "voices", "voices-v1.0.bin"))
 SR = 24000; V = SCRIPT["voice"]; SPEED = SCRIPT["speed"]; OV = SCRIPT["ove"]
-OVE_PH = f'{OV["o"]} {OV["e"]}'
+OVE_PH = OV["phonemes"] if OV.get("methode") == "flux" else f'{OV["o"]} {OV["e"]}'
 ONLY = set(sys.argv[1:])
 
 def phon(say):
@@ -52,6 +52,8 @@ def find_cut(a, t_end):
     return best
 
 def synth(say):
+    if OV.get("methode") == "flux":  # OVE prononcé d'un seul tenant par la narratrice, dans le fil de la phrase
+        return trim(k.create(phon(say)[0], voice=V, speed=SPEED, lang="fr-fr", is_phonemes=True)[0]).astype(np.float32), ["flux"] if "{OVE}" in say else []
     ph, prefixes = phon(say)
     a = trim(k.create(ph, voice=V, speed=SPEED, lang="fr-fr", is_phonemes=True)[0]).astype(np.float32)
     if not prefixes: return a, []

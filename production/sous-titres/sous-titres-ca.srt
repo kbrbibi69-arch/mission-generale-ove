@@ -3,314 +3,314 @@
 Prévenir les atteintes à la probité.
 
 2
-00:00:04,261 --> 00:00:08,161
+00:00:04,261 --> 00:00:07,615
 Pour la Fondation OVE, c’est d’abord une question de confiance.
 
 3
-00:00:08,201 --> 00:00:12,042
+00:00:07,655 --> 00:00:11,496
 Cette présentation de la Direction juridique explique pourquoi une démarche
 
 4
-00:00:12,082 --> 00:00:16,307
+00:00:11,536 --> 00:00:15,761
 structurée, inspirée de la loi Sapin 2, présente un intérêt stratégique.
 
 5
-00:00:17,010 --> 00:00:21,160
+00:00:16,460 --> 00:00:20,060
 La Fondation OVE est une fondation reconnue d’utilité publique.
 
 6
-00:00:21,200 --> 00:00:25,949
+00:00:20,100 --> 00:00:24,849
 Avec l’ensemble des entités de son réseau, elle représente un budget consolidé
 
 7
-00:00:25,989 --> 00:00:30,302
+00:00:24,889 --> 00:00:29,202
 d’environ 280 millions d’euros et mobilise près de 2 500 salariés.
 
 8
-00:00:30,342 --> 00:00:34,611
+00:00:29,242 --> 00:00:33,511
 Elle accompagne chaque année un peu plus de 6 000 personnes sur l’ensemble du territoire.
 
 9
-00:00:34,651 --> 00:00:38,881
+00:00:33,551 --> 00:00:37,781
 Sa gouvernance repose sur un conseil d’administration de 15 membres, un Bureau
 
 10
-00:00:38,921 --> 00:00:40,844
+00:00:37,821 --> 00:00:39,744
 et une direction générale.
 
 11
-00:00:41,540 --> 00:00:44,470
+00:00:40,440 --> 00:00:43,370
 Autour d’elle s’est constitué un écosystème structuré :
 
 12
-00:00:44,510 --> 00:00:48,520
+00:00:43,410 --> 00:00:47,420
 le Fonds de dotation IMOVE, véhicule immobilier et financier, et plus de 35
 
 13
-00:00:48,560 --> 00:00:51,844
+00:00:47,460 --> 00:00:50,744
 sociétés civiles immobilières qui portent le patrimoine.
 
 14
-00:00:51,884 --> 00:00:54,519
+00:00:50,784 --> 00:00:52,973
 S’y ajoutent cinq associations partenaires :
 
 15
-00:00:54,559 --> 00:00:57,558
+00:00:53,013 --> 00:00:55,507
 AMICIAL, gouvernée avec la Croix-Rouge française ;
 
 16
-00:00:57,598 --> 00:01:01,692
+00:00:55,547 --> 00:00:58,952
 OVE Plenior, qui mutualise ses fonctions support avec la Fondation ;
 
 17
-00:01:01,732 --> 00:01:04,428
+00:00:58,992 --> 00:01:01,232
 OVE Caraïbes, en outre-mer ; OVE Transition ;
 
 18
-00:01:04,468 --> 00:01:08,071
+00:01:01,272 --> 00:01:04,319
 et Ressourcial, pour des prestations au sein du réseau.
 
 19
-00:01:08,111 --> 00:01:10,989
+00:01:04,359 --> 00:01:07,237
 Cette organisation répond à des objectifs légitimes :
 
 20
-00:01:11,029 --> 00:01:14,733
+00:01:07,277 --> 00:01:10,981
 coopérer, mutualiser, se spécialiser, distinguer le médico-social du
 
 21
-00:01:14,773 --> 00:01:16,244
+00:01:11,021 --> 00:01:12,492
 patrimoine immobilier.
 
 22
-00:01:16,284 --> 00:01:20,211
+00:01:12,532 --> 00:01:16,459
 Elle multiplie aussi les conventions, les flux et les mandats croisés exercés
 
 23
-00:01:20,251 --> 00:01:22,502
+00:01:16,499 --> 00:01:18,750
 par un nombre limité de décideurs.
 
 24
-00:01:22,802 --> 00:01:26,081
+00:01:19,050 --> 00:01:22,329
 Cette configuration ne révèle, en elle-même, aucune irrégularité ;
 
 25
-00:01:26,121 --> 00:01:28,632
+00:01:22,369 --> 00:01:24,880
 elle appelle simplement un cadre commun.
 
 26
-00:01:29,330 --> 00:01:33,205
+00:01:25,580 --> 00:01:29,455
 Sur le plan juridique, l’article 17 de la loi Sapin 2 impose un programme
 
 27
-00:01:33,245 --> 00:01:37,098
+00:01:29,495 --> 00:01:33,348
 anticorruption à certaines entreprises dépassant des seuils précis.
 
 28
-00:01:37,138 --> 00:01:40,708
+00:01:33,388 --> 00:01:36,958
 Sans analyse complémentaire, on ne peut affirmer que la Fondation y est
 
 29
-00:01:40,748 --> 00:01:43,092
+00:01:36,998 --> 00:01:39,342
 assujettie comme une société commerciale.
 
 30
-00:01:43,132 --> 00:01:46,838
+00:01:39,382 --> 00:01:43,088
 En revanche, l’article 3 habilite l’Agence française anticorruption à
 
 31
-00:01:46,878 --> 00:01:51,481
+00:01:43,128 --> 00:01:47,731
 contrôler, de sa propre initiative, les fondations reconnues d’utilité publique.
 
 32
-00:01:51,521 --> 00:01:55,546
+00:01:47,771 --> 00:01:51,796
 Elle examine leurs procédures contre la corruption, le trafic d’influence, la
 
 33
-00:01:55,586 --> 00:02:00,203
+00:01:51,836 --> 00:01:56,453
 prise illégale d’intérêts, le détournement de fonds publics ou le favoritisme.
 
 34
-00:02:00,900 --> 00:02:04,305
+00:01:57,150 --> 00:02:00,555
 Pourquoi agir maintenant ? Parce que l’environnement devient plus exigeant.
 
 35
-00:02:04,345 --> 00:02:08,019
+00:02:00,595 --> 00:02:04,269
 Les financeurs publics attendent des garanties de bonne gouvernance, et les
 
 36
-00:02:08,059 --> 00:02:10,894
+00:02:04,309 --> 00:02:07,144
 affaires récentes du secteur ont accru la vigilance.
 
 37
-00:02:10,934 --> 00:02:14,823
+00:02:07,184 --> 00:02:11,073
 S’en tenir à des dispositifs dispersés exposerait peu à peu la mission, les
 
 38
-00:02:14,863 --> 00:02:18,558
+00:02:11,113 --> 00:02:14,808
 décideurs, les financements et la réputation de la Fondation.
 
 39
-00:02:19,260 --> 00:02:23,402
+00:02:15,510 --> 00:02:19,378
 Pour la Fondation OVE, appliquer les principes de la loi Sapin 2 ne consiste
 
 40
-00:02:23,442 --> 00:02:26,914
+00:02:19,418 --> 00:02:22,695
 pas seulement à répondre à un environnement juridique.
 
 41
-00:02:27,214 --> 00:02:30,535
+00:02:22,995 --> 00:02:26,316
 Il s’agit de protéger sa mission d’intérêt général, les personnes
 
 42
-00:02:30,575 --> 00:02:34,103
+00:02:26,356 --> 00:02:29,884
 accompagnées, ses décideurs, ses collaborateurs, ses ressources et la
 
 43
-00:02:34,143 --> 00:02:36,142
+00:02:29,924 --> 00:02:31,923
 confiance de ses partenaires.
 
 44
-00:02:37,140 --> 00:02:39,669
+00:02:32,920 --> 00:02:35,449
 Ce cadre protège aussi celles et ceux qui décident.
 
 45
-00:02:39,709 --> 00:02:43,222
+00:02:35,489 --> 00:02:39,002
 Lorsqu’une même personne siège dans plusieurs instances, selon une logique de
 
 46
-00:02:43,262 --> 00:02:45,783
+00:02:39,042 --> 00:02:41,563
 réseau, quatre questions deviennent essentielles.
 
 47
-00:02:45,823 --> 00:02:49,259
+00:02:41,603 --> 00:02:45,039
 Pour le compte de quelle personne morale la décision est-elle prise ?
 
 48
-00:02:49,299 --> 00:02:50,890
+00:02:45,079 --> 00:02:46,670
 Quelle instance doit l’autoriser ?
 
 49
-00:02:50,930 --> 00:02:52,820
+00:02:46,710 --> 00:02:48,600
 Quelle délégation permet de signer ?
 
 50
-00:02:52,860 --> 00:02:55,400
+00:02:48,640 --> 00:02:51,180
 Quelles informations remonter à chaque gouvernance ?
 
 51
-00:02:55,440 --> 00:02:59,247
+00:02:51,220 --> 00:02:55,027
 Des réponses écrites et partagées valent mieux que des usages implicites.
 
 52
-00:02:59,287 --> 00:03:02,682
+00:02:55,067 --> 00:02:58,462
 En cas de contrôle, pouvoir le démontrer est une protection.
 
 53
-00:03:03,380 --> 00:03:07,163
+00:02:59,160 --> 00:03:02,943
 Le dispositif proposé repose sur les trois piliers recommandés par l’Agence
 
 54
-00:03:07,203 --> 00:03:11,138
+00:03:02,983 --> 00:03:06,918
 française anticorruption : l’engagement de la gouvernance, la cartographie des
 
 55
-00:03:11,178 --> 00:03:13,069
+00:03:06,958 --> 00:03:08,849
 risques et des mesures adaptées.
 
 56
-00:03:13,109 --> 00:03:16,759
+00:03:08,889 --> 00:03:12,539
 Concrètement : un code de conduite, une politique de gestion des conflits
 
 57
-00:03:16,799 --> 00:03:20,701
+00:03:12,579 --> 00:03:16,481
 d’intérêts et des mandats croisés, un dispositif d’alerte interne sécurisé,
 
 58
-00:03:20,741 --> 00:03:24,582
+00:03:16,521 --> 00:03:20,362
 une évaluation proportionnée des tiers, des contrôles comptables ciblés et un
 
 59
-00:03:24,622 --> 00:03:25,789
+00:03:20,402 --> 00:03:21,569
 plan de formation.
 
 60
-00:03:25,829 --> 00:03:30,294
+00:03:21,609 --> 00:03:26,074
 Proportionné signifie graduer les exigences selon les montants, l’urgence et les risques.
 
 61
-00:03:30,334 --> 00:03:32,953
+00:03:26,114 --> 00:03:28,733
 L’objectif est de sécuriser, sans alourdir.
 
 62
-00:03:33,650 --> 00:03:36,716
+00:03:29,430 --> 00:03:32,496
 La démarche se déploierait progressivement, sur deux ans.
 
 63
-00:03:36,756 --> 00:03:39,308
+00:03:32,536 --> 00:03:35,088
 Année 1 : comprendre, cartographier, concevoir.
 
 64
-00:03:39,348 --> 00:03:43,138
+00:03:35,128 --> 00:03:38,918
 Cadrage, diagnostic, cartographie des risques, dispositif cible.
 
 65
-00:03:43,178 --> 00:03:45,221
+00:03:38,958 --> 00:03:41,001
 Année 2 : valider, déployer, ajuster.
 
 66
-00:03:45,261 --> 00:03:48,505
+00:03:41,041 --> 00:03:44,285
 Validation, formation, pilote, généralisation, bilan.
 
 67
-00:03:48,545 --> 00:03:51,012
+00:03:44,325 --> 00:03:46,792
 Des indicateurs en mesureront l’effectivité.
 
 68
-00:03:51,052 --> 00:03:54,543
+00:03:46,832 --> 00:03:50,323
 Soyons lucides : aucun dispositif ne supprime totalement le risque ;
 
 69
-00:03:54,583 --> 00:03:59,548
+00:03:50,363 --> 00:03:55,328
 il permet de le réduire, de le maîtriser et de démontrer la diligence de la Fondation.
 
 70
-00:04:00,250 --> 00:04:02,782
+00:03:56,030 --> 00:03:58,562
 Il est donc proposé au conseil d’administration :
 
 71
-00:04:02,822 --> 00:04:05,714
+00:03:58,602 --> 00:04:01,494
 de reconnaître l’intérêt stratégique de la démarche ;
 
 72
-00:04:05,754 --> 00:04:08,689
+00:04:01,534 --> 00:04:04,469
 d’autoriser le diagnostic et la cartographie des risques ;
 
 73
-00:04:08,729 --> 00:04:11,301
+00:04:04,509 --> 00:04:07,081
 de confier le portage à la Direction générale ;
 
 74
-00:04:11,341 --> 00:04:16,603
+00:04:07,121 --> 00:04:12,383
 et de confier le pilotage à la Direction juridique, avec un comité de pilotage transversal,
 
 75
-00:04:16,643 --> 00:04:20,612
+00:04:12,423 --> 00:04:16,392
 et un compte rendu annuel au conseil d’administration, complété par un suivi
 
 76
-00:04:20,652 --> 00:04:22,389
+00:04:16,432 --> 00:04:18,169
 intermédiaire par le Bureau.
 
 77
-00:04:22,429 --> 00:04:26,521
+00:04:18,209 --> 00:04:22,301
 Le dispositif définitif restera soumis aux instances compétentes.
 
 78
-00:04:26,921 --> 00:04:30,312
+00:04:22,701 --> 00:04:26,092
 Protéger la mission, les personnes, les décideurs et la confiance :
 
 79
-00:04:30,352 --> 00:04:34,949
+00:04:26,132 --> 00:04:30,729
 c’est la trajectoire, prudente mais résolue, que nous vous proposons de valider.
 

@@ -4,60 +4,60 @@
    "id": "01-ouverture",
    "theme": "sombre",
    "start": 0.0,
-   "duration": 16.46
+   "duration": 15.91
   },
   {
    "id": "02-fondation",
    "theme": "clair",
-   "start": 16.46,
-   "duration": 24.53
+   "start": 15.91,
+   "duration": 23.98
   },
   {
    "id": "03-ecosysteme",
    "theme": "clair",
-   "start": 40.99,
-   "duration": 47.79
+   "start": 39.89,
+   "duration": 45.14
   },
   {
    "id": "04-cadre",
    "theme": "clair",
-   "start": 88.78,
+   "start": 85.03,
    "duration": 31.57
   },
   {
    "id": "05-maintenant",
    "theme": "clair",
-   "start": 120.35,
+   "start": 116.6,
    "duration": 18.36
   },
   {
    "id": "06-message",
    "theme": "sombre",
-   "start": 138.71,
-   "duration": 17.88
+   "start": 134.96,
+   "duration": 17.41
   },
   {
    "id": "07-decideurs",
    "theme": "clair",
-   "start": 156.59,
+   "start": 152.37,
    "duration": 26.24
   },
   {
    "id": "08-dispositif",
    "theme": "clair",
-   "start": 182.83,
+   "start": 178.61,
    "duration": 30.27
   },
   {
    "id": "09-feuille-de-route",
    "theme": "clair",
-   "start": 213.1,
+   "start": 208.88,
    "duration": 26.6
   },
   {
    "id": "10-decisions",
    "theme": "sombre",
-   "start": 239.7,
+   "start": 235.48,
    "duration": 41.75
   }
  ],
@@ -67,23 +67,23 @@
     "01-ouverture": {
      "a": 2.2,
      "b": 4.261,
-     "c": 8.201,
-     "end": 15.807
+     "c": 7.655,
+     "end": 15.261
     },
     "02-fondation": {
      "a": 0.55,
-     "b": 4.74,
-     "c": 13.882,
-     "d": 18.191,
-     "end": 23.884
+     "b": 4.19,
+     "c": 13.332,
+     "d": 17.641,
+     "end": 23.334
     },
     "03-ecosysteme": {
      "a": 0.55,
      "b": 10.894,
-     "c": 27.121,
-     "d": 35.294,
-     "e": 41.812,
-     "end": 47.142
+     "c": 24.469,
+     "d": 32.642,
+     "e": 39.16,
+     "end": 44.49
     },
     "04-cadre": {
      "a": 0.55,
@@ -100,8 +100,8 @@
     },
     "06-message": {
      "a": 0.55,
-     "b": 8.504,
-     "end": 16.932
+     "b": 8.035,
+     "end": 16.463
     },
     "07-decideurs": {
      "a": 0.55,
@@ -148,367 +148,367 @@
      "text": "Prévenir les atteintes à la probité.",
      "start": 2.2,
      "end": 3.961,
-     "wav": ".media/voice-ca/01-ouverture-a-5264e7f85a.wav"
+     "wav": ".media/voice-ca/01-ouverture-a-24ce9aa2aa.wav"
     },
     {
      "scene": "01-ouverture",
      "id": "b",
      "text": "Pour la Fondation OVE, c’est d’abord une question de confiance.",
      "start": 4.261,
-     "end": 7.901,
-     "wav": ".media/voice-ca/01-ouverture-b-fc5375acd2.wav"
+     "end": 7.355,
+     "wav": ".media/voice-ca/01-ouverture-b-46dda1c33c.wav"
     },
     {
      "scene": "01-ouverture",
      "id": "c",
      "text": "Cette présentation de la Direction juridique explique pourquoi une démarche structurée, inspirée de la loi Sapin 2, présente un intérêt stratégique.",
-     "start": 8.201,
-     "end": 15.807,
-     "wav": ".media/voice-ca/01-ouverture-c-a0b9586791.wav"
+     "start": 7.655,
+     "end": 15.261,
+     "wav": ".media/voice-ca/01-ouverture-c-34696c1ad6.wav"
     },
     {
      "scene": "02-fondation",
      "id": "a",
      "text": "La Fondation OVE est une fondation reconnue d’utilité publique.",
-     "start": 17.01,
-     "end": 20.9,
-     "wav": ".media/voice-ca/02-fondation-a-0f6acbc878.wav"
+     "start": 16.46,
+     "end": 19.8,
+     "wav": ".media/voice-ca/02-fondation-a-ef509cfd7d.wav"
     },
     {
      "scene": "02-fondation",
      "id": "b",
      "text": "Avec l’ensemble des entités de son réseau, elle représente un budget consolidé d’environ 280 millions d’euros et mobilise près de 2 500 salariés.",
-     "start": 21.2,
-     "end": 30.042,
-     "wav": ".media/voice-ca/02-fondation-b-9560489eaf.wav"
+     "start": 20.1,
+     "end": 28.942,
+     "wav": ".media/voice-ca/02-fondation-b-77cdb0e1b9.wav"
     },
     {
      "scene": "02-fondation",
      "id": "c",
      "text": "Elle accompagne chaque année un peu plus de 6 000 personnes sur l’ensemble du territoire.",
-     "start": 30.342,
-     "end": 34.351,
-     "wav": ".media/voice-ca/02-fondation-c-978aaf5963.wav"
+     "start": 29.242,
+     "end": 33.251,
+     "wav": ".media/voice-ca/02-fondation-c-7679e543db.wav"
     },
     {
      "scene": "02-fondation",
      "id": "d",
      "text": "Sa gouvernance repose sur un conseil d’administration de 15 membres, un Bureau et une direction générale.",
-     "start": 34.651,
-     "end": 40.344,
-     "wav": ".media/voice-ca/02-fondation-d-c53f7b81af.wav"
+     "start": 33.551,
+     "end": 39.244,
+     "wav": ".media/voice-ca/02-fondation-d-4416c83e0f.wav"
     },
     {
      "scene": "03-ecosysteme",
      "id": "a",
      "text": "Autour d’elle s’est constitué un écosystème structuré : le Fonds de dotation IMOVE, véhicule immobilier et financier, et plus de 35 sociétés civiles immobilières qui portent le patrimoine.",
-     "start": 41.54,
-     "end": 51.584,
-     "wav": ".media/voice-ca/03-ecosysteme-a-59166c56ba.wav"
+     "start": 40.44,
+     "end": 50.484,
+     "wav": ".media/voice-ca/03-ecosysteme-a-3e73ae039c.wav"
     },
     {
      "scene": "03-ecosysteme",
      "id": "b",
      "text": "S’y ajoutent cinq associations partenaires : AMICIAL, gouvernée avec la Croix-Rouge française ; OVE Plenior, qui mutualise ses fonctions support avec la Fondation ; OVE Caraïbes, en outre-mer ; OVE Transition ; et Ressourcial, pour des prestations au sein du réseau.",
-     "start": 51.884,
-     "end": 67.811,
-     "wav": ".media/voice-ca/03-ecosysteme-b-60fb089943.wav"
+     "start": 50.784,
+     "end": 64.059,
+     "wav": ".media/voice-ca/03-ecosysteme-b-5f02cce980.wav"
     },
     {
      "scene": "03-ecosysteme",
      "id": "c",
      "text": "Cette organisation répond à des objectifs légitimes : coopérer, mutualiser, se spécialiser, distinguer le médico-social du patrimoine immobilier.",
-     "start": 68.111,
-     "end": 75.984,
-     "wav": ".media/voice-ca/03-ecosysteme-c-4dd21df4f3.wav"
+     "start": 64.359,
+     "end": 72.232,
+     "wav": ".media/voice-ca/03-ecosysteme-c-c198aa3c60.wav"
     },
     {
      "scene": "03-ecosysteme",
      "id": "d",
      "text": "Elle multiplie aussi les conventions, les flux et les mandats croisés exercés par un nombre limité de décideurs.",
-     "start": 76.284,
-     "end": 82.002,
-     "wav": ".media/voice-ca/03-ecosysteme-d-32fba6a497.wav"
+     "start": 72.532,
+     "end": 78.25,
+     "wav": ".media/voice-ca/03-ecosysteme-d-8f502854f2.wav"
     },
     {
      "scene": "03-ecosysteme",
      "id": "e",
      "text": "Cette configuration ne révèle, en elle-même, aucune irrégularité ; elle appelle simplement un cadre commun.",
-     "start": 82.802,
-     "end": 88.132,
-     "wav": ".media/voice-ca/03-ecosysteme-e-d82c0ee29f.wav"
+     "start": 79.05,
+     "end": 84.38,
+     "wav": ".media/voice-ca/03-ecosysteme-e-9032f839c0.wav"
     },
     {
      "scene": "04-cadre",
      "id": "a",
      "text": "Sur le plan juridique, l’article 17 de la loi Sapin 2 impose un programme anticorruption à certaines entreprises dépassant des seuils précis.",
-     "start": 89.33,
-     "end": 96.838,
-     "wav": ".media/voice-ca/04-cadre-a-9e76f08a21.wav"
+     "start": 85.58,
+     "end": 93.088,
+     "wav": ".media/voice-ca/04-cadre-a-55f8312c9a.wav"
     },
     {
      "scene": "04-cadre",
      "id": "b",
      "text": "Sans analyse complémentaire, on ne peut affirmer que la Fondation y est assujettie comme une société commerciale.",
-     "start": 97.138,
-     "end": 102.832,
-     "wav": ".media/voice-ca/04-cadre-b-38927e6120.wav"
+     "start": 93.388,
+     "end": 99.082,
+     "wav": ".media/voice-ca/04-cadre-b-0db849d8b4.wav"
     },
     {
      "scene": "04-cadre",
      "id": "c",
      "text": "En revanche, l’article 3 habilite l’Agence française anticorruption à contrôler, de sa propre initiative, les fondations reconnues d’utilité publique.",
-     "start": 103.132,
-     "end": 111.221,
-     "wav": ".media/voice-ca/04-cadre-c-df30ff5364.wav"
+     "start": 99.382,
+     "end": 107.471,
+     "wav": ".media/voice-ca/04-cadre-c-26ab962902.wav"
     },
     {
      "scene": "04-cadre",
      "id": "d",
      "text": "Elle examine leurs procédures contre la corruption, le trafic d’influence, la prise illégale d’intérêts, le détournement de fonds publics ou le favoritisme.",
-     "start": 111.521,
-     "end": 119.703,
-     "wav": ".media/voice-ca/04-cadre-d-cf7684c28f.wav"
+     "start": 107.771,
+     "end": 115.953,
+     "wav": ".media/voice-ca/04-cadre-d-f29470c335.wav"
     },
     {
      "scene": "05-maintenant",
      "id": "a",
      "text": "Pourquoi agir maintenant ? Parce que l’environnement devient plus exigeant.",
-     "start": 120.9,
-     "end": 124.045,
-     "wav": ".media/voice-ca/05-maintenant-a-dc1516ea82.wav"
+     "start": 117.15,
+     "end": 120.295,
+     "wav": ".media/voice-ca/05-maintenant-a-60844f5dc8.wav"
     },
     {
      "scene": "05-maintenant",
      "id": "b",
      "text": "Les financeurs publics attendent des garanties de bonne gouvernance, et les affaires récentes du secteur ont accru la vigilance.",
-     "start": 124.345,
-     "end": 130.634,
-     "wav": ".media/voice-ca/05-maintenant-b-7a7bc761c6.wav"
+     "start": 120.595,
+     "end": 126.884,
+     "wav": ".media/voice-ca/05-maintenant-b-ea908aa120.wav"
     },
     {
      "scene": "05-maintenant",
      "id": "c",
      "text": "S’en tenir à des dispositifs dispersés exposerait peu à peu la mission, les décideurs, les financements et la réputation de la Fondation.",
-     "start": 130.934,
-     "end": 138.058,
-     "wav": ".media/voice-ca/05-maintenant-c-4e8bd2492d.wav"
+     "start": 127.184,
+     "end": 134.308,
+     "wav": ".media/voice-ca/05-maintenant-c-d75c3004e3.wav"
     },
     {
      "scene": "06-message",
      "id": "a",
      "text": "Pour la Fondation OVE, appliquer les principes de la loi Sapin 2 ne consiste pas seulement à répondre à un environnement juridique.",
-     "start": 139.26,
-     "end": 146.414,
-     "wav": ".media/voice-ca/06-message-a-937085a0e2.wav"
+     "start": 135.51,
+     "end": 142.195,
+     "wav": ".media/voice-ca/06-message-a-677fa4aa0d.wav"
     },
     {
      "scene": "06-message",
      "id": "b",
      "text": "Il s’agit de protéger sa mission d’intérêt général, les personnes accompagnées, ses décideurs, ses collaborateurs, ses ressources et la confiance de ses partenaires.",
-     "start": 147.214,
-     "end": 155.642,
-     "wav": ".media/voice-ca/06-message-b-d60506179a.wav"
+     "start": 142.995,
+     "end": 151.423,
+     "wav": ".media/voice-ca/06-message-b-8a75890d62.wav"
     },
     {
      "scene": "07-decideurs",
      "id": "a",
      "text": "Ce cadre protège aussi celles et ceux qui décident.",
-     "start": 157.14,
-     "end": 159.409,
-     "wav": ".media/voice-ca/07-decideurs-a-624b02e678.wav"
+     "start": 152.92,
+     "end": 155.189,
+     "wav": ".media/voice-ca/07-decideurs-a-fae3e04b41.wav"
     },
     {
      "scene": "07-decideurs",
      "id": "b",
      "text": "Lorsqu’une même personne siège dans plusieurs instances, selon une logique de réseau, quatre questions deviennent essentielles.",
-     "start": 159.709,
-     "end": 165.523,
-     "wav": ".media/voice-ca/07-decideurs-b-c0f78cfbd9.wav"
+     "start": 155.489,
+     "end": 161.303,
+     "wav": ".media/voice-ca/07-decideurs-b-d10b7da719.wav"
     },
     {
      "scene": "07-decideurs",
      "id": "q1",
      "text": "Pour le compte de quelle personne morale la décision est-elle prise ?",
-     "start": 165.823,
-     "end": 168.999,
-     "wav": ".media/voice-ca/07-decideurs-q1-d9b0784d82.wav"
+     "start": 161.603,
+     "end": 164.779,
+     "wav": ".media/voice-ca/07-decideurs-q1-d21d6f3e85.wav"
     },
     {
      "scene": "07-decideurs",
      "id": "q2",
      "text": "Quelle instance doit l’autoriser ?",
-     "start": 169.299,
-     "end": 170.63,
-     "wav": ".media/voice-ca/07-decideurs-q2-9aca4e4678.wav"
+     "start": 165.079,
+     "end": 166.41,
+     "wav": ".media/voice-ca/07-decideurs-q2-a088c872eb.wav"
     },
     {
      "scene": "07-decideurs",
      "id": "q3",
      "text": "Quelle délégation permet de signer ?",
-     "start": 170.93,
-     "end": 172.56,
-     "wav": ".media/voice-ca/07-decideurs-q3-87b5b524b0.wav"
+     "start": 166.71,
+     "end": 168.34,
+     "wav": ".media/voice-ca/07-decideurs-q3-554209ce4f.wav"
     },
     {
      "scene": "07-decideurs",
      "id": "q4",
      "text": "Quelles informations remonter à chaque gouvernance ?",
-     "start": 172.86,
-     "end": 175.14,
-     "wav": ".media/voice-ca/07-decideurs-q4-0bb9786a0d.wav"
+     "start": 168.64,
+     "end": 170.92,
+     "wav": ".media/voice-ca/07-decideurs-q4-c4040eda80.wav"
     },
     {
      "scene": "07-decideurs",
      "id": "h2",
      "text": "Des réponses écrites et partagées valent mieux que des usages implicites.",
-     "start": 175.44,
-     "end": 178.987,
-     "wav": ".media/voice-ca/07-decideurs-h2-568394d0cf.wav"
+     "start": 171.22,
+     "end": 174.767,
+     "wav": ".media/voice-ca/07-decideurs-h2-5bd3c5fd4f.wav"
     },
     {
      "scene": "07-decideurs",
      "id": "c",
      "text": "En cas de contrôle, pouvoir le démontrer est une protection.",
-     "start": 179.287,
-     "end": 182.182,
-     "wav": ".media/voice-ca/07-decideurs-c-3834803369.wav"
+     "start": 175.067,
+     "end": 177.962,
+     "wav": ".media/voice-ca/07-decideurs-c-093f32c1af.wav"
     },
     {
      "scene": "08-dispositif",
      "id": "a",
      "text": "Le dispositif proposé repose sur les trois piliers recommandés par l’Agence française anticorruption : l’engagement de la gouvernance, la cartographie des risques et des mesures adaptées.",
-     "start": 183.38,
-     "end": 192.809,
-     "wav": ".media/voice-ca/08-dispositif-a-04fe57e2ed.wav"
+     "start": 179.16,
+     "end": 188.589,
+     "wav": ".media/voice-ca/08-dispositif-a-a64983002d.wav"
     },
     {
      "scene": "08-dispositif",
      "id": "b",
      "text": "Concrètement : un code de conduite, une politique de gestion des conflits d’intérêts et des mandats croisés, un dispositif d’alerte interne sécurisé,",
-     "start": 193.109,
-     "end": 200.591,
-     "wav": ".media/voice-ca/08-dispositif-b-9a1bcf414e.wav"
+     "start": 188.889,
+     "end": 196.371,
+     "wav": ".media/voice-ca/08-dispositif-b-1dd4ed6944.wav"
     },
     {
      "scene": "08-dispositif",
      "id": "c",
      "text": "une évaluation proportionnée des tiers, des contrôles comptables ciblés et un plan de formation.",
-     "start": 200.741,
-     "end": 205.529,
-     "wav": ".media/voice-ca/08-dispositif-c-9aef7c50ef.wav"
+     "start": 196.521,
+     "end": 201.309,
+     "wav": ".media/voice-ca/08-dispositif-c-0caf6e2f9c.wav"
     },
     {
      "scene": "08-dispositif",
      "id": "d",
      "text": "Proportionné signifie graduer les exigences selon les montants, l’urgence et les risques.",
-     "start": 205.829,
-     "end": 210.034,
-     "wav": ".media/voice-ca/08-dispositif-d-b7ef09566b.wav"
+     "start": 201.609,
+     "end": 205.814,
+     "wav": ".media/voice-ca/08-dispositif-d-23ac7e81c3.wav"
     },
     {
      "scene": "08-dispositif",
      "id": "h3",
      "text": "L’objectif est de sécuriser, sans alourdir.",
-     "start": 210.334,
-     "end": 212.453,
-     "wav": ".media/voice-ca/08-dispositif-h3-00e94c07c2.wav"
+     "start": 206.114,
+     "end": 208.233,
+     "wav": ".media/voice-ca/08-dispositif-h3-2ee61f01f5.wav"
     },
     {
      "scene": "09-feuille-de-route",
      "id": "a",
      "text": "La démarche se déploierait progressivement, sur deux ans.",
-     "start": 213.65,
-     "end": 216.456,
-     "wav": ".media/voice-ca/09-feuille-de-route-a-196253c55f.wav"
+     "start": 209.43,
+     "end": 212.236,
+     "wav": ".media/voice-ca/09-feuille-de-route-a-f927e6a6d3.wav"
     },
     {
      "scene": "09-feuille-de-route",
      "id": "b",
      "text": "Année 1 : comprendre, cartographier, concevoir. Cadrage, diagnostic, cartographie des risques, dispositif cible.",
-     "start": 216.756,
-     "end": 222.878,
-     "wav": ".media/voice-ca/09-feuille-de-route-b-57f1b66aa2.wav"
+     "start": 212.536,
+     "end": 218.658,
+     "wav": ".media/voice-ca/09-feuille-de-route-b-025c3bdedb.wav"
     },
     {
      "scene": "09-feuille-de-route",
      "id": "c",
      "text": "Année 2 : valider, déployer, ajuster. Validation, formation, pilote, généralisation, bilan.",
-     "start": 223.178,
-     "end": 228.245,
-     "wav": ".media/voice-ca/09-feuille-de-route-c-a49a6ad3d0.wav"
+     "start": 218.958,
+     "end": 224.025,
+     "wav": ".media/voice-ca/09-feuille-de-route-c-bca0d5ef7a.wav"
     },
     {
      "scene": "09-feuille-de-route",
      "id": "d",
      "text": "Des indicateurs en mesureront l’effectivité.",
-     "start": 228.545,
-     "end": 230.752,
-     "wav": ".media/voice-ca/09-feuille-de-route-d-f7b8e0829c.wav"
+     "start": 224.325,
+     "end": 226.532,
+     "wav": ".media/voice-ca/09-feuille-de-route-d-9bd42a0bae.wav"
     },
     {
      "scene": "09-feuille-de-route",
      "id": "e",
      "text": "Soyons lucides : aucun dispositif ne supprime totalement le risque ; il permet de le réduire, de le maîtriser et de démontrer la diligence de la Fondation.",
-     "start": 231.052,
-     "end": 239.048,
-     "wav": ".media/voice-ca/09-feuille-de-route-e-95629deb89.wav"
+     "start": 226.832,
+     "end": 234.828,
+     "wav": ".media/voice-ca/09-feuille-de-route-e-44d45d6227.wav"
     },
     {
      "scene": "10-decisions",
      "id": "a",
      "text": "Il est donc proposé au conseil d’administration : de reconnaître l’intérêt stratégique de la démarche ;",
-     "start": 240.25,
-     "end": 245.604,
-     "wav": ".media/voice-ca/10-decisions-a-2308a9eb30.wav"
+     "start": 236.03,
+     "end": 241.384,
+     "wav": ".media/voice-ca/10-decisions-a-c47370466c.wav"
     },
     {
      "scene": "10-decisions",
      "id": "b",
      "text": "d’autoriser le diagnostic et la cartographie des risques ;",
-     "start": 245.754,
-     "end": 248.579,
-     "wav": ".media/voice-ca/10-decisions-b-ce9b2e07dd.wav"
+     "start": 241.534,
+     "end": 244.359,
+     "wav": ".media/voice-ca/10-decisions-b-76d632c58b.wav"
     },
     {
      "scene": "10-decisions",
      "id": "c",
      "text": "de confier le portage à la Direction générale ;",
-     "start": 248.729,
-     "end": 251.191,
-     "wav": ".media/voice-ca/10-decisions-c-433d1a8dc9.wav"
+     "start": 244.509,
+     "end": 246.971,
+     "wav": ".media/voice-ca/10-decisions-c-8de396ee2f.wav"
     },
     {
      "scene": "10-decisions",
      "id": "d",
      "text": "et de confier le pilotage à la Direction juridique, avec un comité de pilotage transversal,",
-     "start": 251.341,
-     "end": 256.493,
-     "wav": ".media/voice-ca/10-decisions-d-3a8dc6648b.wav"
+     "start": 247.121,
+     "end": 252.273,
+     "wav": ".media/voice-ca/10-decisions-d-39dd83fa6e.wav"
     },
     {
      "scene": "10-decisions",
      "id": "e",
      "text": "et un compte rendu annuel au conseil d’administration, complété par un suivi intermédiaire par le Bureau.",
-     "start": 256.643,
-     "end": 262.129,
-     "wav": ".media/voice-ca/10-decisions-e-49249f3d49.wav"
+     "start": 252.423,
+     "end": 257.909,
+     "wav": ".media/voice-ca/10-decisions-e-223192c81e.wav"
     },
     {
      "scene": "10-decisions",
      "id": "f",
      "text": "Le dispositif définitif restera soumis aux instances compétentes.",
-     "start": 262.429,
-     "end": 266.021,
-     "wav": ".media/voice-ca/10-decisions-f-7af06d9a22.wav"
+     "start": 258.209,
+     "end": 261.801,
+     "wav": ".media/voice-ca/10-decisions-f-ed6377df10.wav"
     },
     {
      "scene": "10-decisions",
      "id": "g",
      "text": "Protéger la mission, les personnes, les décideurs et la confiance : c’est la trajectoire, prudente mais résolue, que nous vous proposons de valider.",
-     "start": 266.921,
-     "end": 274.449,
-     "wav": ".media/voice-ca/10-decisions-g-71cee20fca.wav"
+     "start": 262.701,
+     "end": 270.229,
+     "wav": ".media/voice-ca/10-decisions-g-a472dc7bcc.wav"
     }
    ],
    "captions": [
@@ -519,396 +519,396 @@
     },
     {
      "start": 4.261,
-     "end": 8.161,
+     "end": 7.615,
      "text": "Pour la Fondation OVE, c’est d’abord une question de confiance."
     },
     {
-     "start": 8.201,
-     "end": 12.042,
+     "start": 7.655,
+     "end": 11.496,
      "text": "Cette présentation de la Direction juridique explique pourquoi une démarche"
     },
     {
-     "start": 12.082,
-     "end": 16.307,
+     "start": 11.536,
+     "end": 15.761,
      "text": "structurée, inspirée de la loi Sapin 2, présente un intérêt stratégique."
     },
     {
-     "start": 17.01,
-     "end": 21.16,
+     "start": 16.46,
+     "end": 20.06,
      "text": "La Fondation OVE est une fondation reconnue d’utilité publique."
     },
     {
-     "start": 21.2,
-     "end": 25.949,
+     "start": 20.1,
+     "end": 24.849,
      "text": "Avec l’ensemble des entités de son réseau, elle représente un budget consolidé"
     },
     {
-     "start": 25.989,
-     "end": 30.302,
+     "start": 24.889,
+     "end": 29.202,
      "text": "d’environ 280 millions d’euros et mobilise près de 2 500 salariés."
     },
     {
-     "start": 30.342,
-     "end": 34.611,
+     "start": 29.242,
+     "end": 33.511,
      "text": "Elle accompagne chaque année un peu plus de 6 000 personnes sur l’ensemble du territoire."
     },
     {
-     "start": 34.651,
-     "end": 38.881,
+     "start": 33.551,
+     "end": 37.781,
      "text": "Sa gouvernance repose sur un conseil d’administration de 15 membres, un Bureau"
     },
     {
-     "start": 38.921,
-     "end": 40.844,
+     "start": 37.821,
+     "end": 39.744,
      "text": "et une direction générale."
     },
     {
-     "start": 41.54,
-     "end": 44.47,
+     "start": 40.44,
+     "end": 43.37,
      "text": "Autour d’elle s’est constitué un écosystème structuré :"
     },
     {
-     "start": 44.51,
-     "end": 48.52,
+     "start": 43.41,
+     "end": 47.42,
      "text": "le Fonds de dotation IMOVE, véhicule immobilier et financier, et plus de 35"
     },
     {
-     "start": 48.56,
-     "end": 51.844,
+     "start": 47.46,
+     "end": 50.744,
      "text": "sociétés civiles immobilières qui portent le patrimoine."
     },
     {
-     "start": 51.884,
-     "end": 54.519,
+     "start": 50.784,
+     "end": 52.973,
      "text": "S’y ajoutent cinq associations partenaires :"
     },
     {
-     "start": 54.559,
-     "end": 57.558,
+     "start": 53.013,
+     "end": 55.507,
      "text": "AMICIAL, gouvernée avec la Croix-Rouge française ;"
     },
     {
-     "start": 57.598,
-     "end": 61.692,
+     "start": 55.547,
+     "end": 58.952,
      "text": "OVE Plenior, qui mutualise ses fonctions support avec la Fondation ;"
     },
     {
-     "start": 61.732,
-     "end": 64.428,
+     "start": 58.992,
+     "end": 61.232,
      "text": "OVE Caraïbes, en outre-mer ; OVE Transition ;"
     },
     {
-     "start": 64.468,
-     "end": 68.071,
+     "start": 61.272,
+     "end": 64.319,
      "text": "et Ressourcial, pour des prestations au sein du réseau."
     },
     {
-     "start": 68.111,
-     "end": 70.989,
+     "start": 64.359,
+     "end": 67.237,
      "text": "Cette organisation répond à des objectifs légitimes :"
     },
     {
-     "start": 71.029,
-     "end": 74.733,
+     "start": 67.277,
+     "end": 70.981,
      "text": "coopérer, mutualiser, se spécialiser, distinguer le médico-social du"
     },
     {
-     "start": 74.773,
-     "end": 76.244,
+     "start": 71.021,
+     "end": 72.492,
      "text": "patrimoine immobilier."
     },
     {
-     "start": 76.284,
-     "end": 80.211,
+     "start": 72.532,
+     "end": 76.459,
      "text": "Elle multiplie aussi les conventions, les flux et les mandats croisés exercés"
     },
     {
-     "start": 80.251,
-     "end": 82.502,
+     "start": 76.499,
+     "end": 78.75,
      "text": "par un nombre limité de décideurs."
     },
     {
-     "start": 82.802,
-     "end": 86.081,
+     "start": 79.05,
+     "end": 82.329,
      "text": "Cette configuration ne révèle, en elle-même, aucune irrégularité ;"
     },
     {
-     "start": 86.121,
-     "end": 88.632,
+     "start": 82.369,
+     "end": 84.88,
      "text": "elle appelle simplement un cadre commun."
     },
     {
-     "start": 89.33,
-     "end": 93.205,
+     "start": 85.58,
+     "end": 89.455,
      "text": "Sur le plan juridique, l’article 17 de la loi Sapin 2 impose un programme"
     },
     {
-     "start": 93.245,
-     "end": 97.098,
+     "start": 89.495,
+     "end": 93.348,
      "text": "anticorruption à certaines entreprises dépassant des seuils précis."
     },
     {
-     "start": 97.138,
-     "end": 100.708,
+     "start": 93.388,
+     "end": 96.958,
      "text": "Sans analyse complémentaire, on ne peut affirmer que la Fondation y est"
     },
     {
-     "start": 100.748,
-     "end": 103.092,
+     "start": 96.998,
+     "end": 99.342,
      "text": "assujettie comme une société commerciale."
     },
     {
-     "start": 103.132,
-     "end": 106.838,
+     "start": 99.382,
+     "end": 103.088,
      "text": "En revanche, l’article 3 habilite l’Agence française anticorruption à"
     },
     {
-     "start": 106.878,
-     "end": 111.481,
+     "start": 103.128,
+     "end": 107.731,
      "text": "contrôler, de sa propre initiative, les fondations reconnues d’utilité publique."
     },
     {
-     "start": 111.521,
-     "end": 115.546,
+     "start": 107.771,
+     "end": 111.796,
      "text": "Elle examine leurs procédures contre la corruption, le trafic d’influence, la"
     },
     {
-     "start": 115.586,
-     "end": 120.203,
+     "start": 111.836,
+     "end": 116.453,
      "text": "prise illégale d’intérêts, le détournement de fonds publics ou le favoritisme."
     },
     {
-     "start": 120.9,
-     "end": 124.305,
+     "start": 117.15,
+     "end": 120.555,
      "text": "Pourquoi agir maintenant ? Parce que l’environnement devient plus exigeant."
     },
     {
-     "start": 124.345,
-     "end": 128.019,
+     "start": 120.595,
+     "end": 124.269,
      "text": "Les financeurs publics attendent des garanties de bonne gouvernance, et les"
     },
     {
-     "start": 128.059,
-     "end": 130.894,
+     "start": 124.309,
+     "end": 127.144,
      "text": "affaires récentes du secteur ont accru la vigilance."
     },
     {
-     "start": 130.934,
-     "end": 134.823,
+     "start": 127.184,
+     "end": 131.073,
      "text": "S’en tenir à des dispositifs dispersés exposerait peu à peu la mission, les"
     },
     {
-     "start": 134.863,
-     "end": 138.558,
+     "start": 131.113,
+     "end": 134.808,
      "text": "décideurs, les financements et la réputation de la Fondation."
     },
     {
-     "start": 139.26,
-     "end": 143.402,
+     "start": 135.51,
+     "end": 139.378,
      "text": "Pour la Fondation OVE, appliquer les principes de la loi Sapin 2 ne consiste"
     },
     {
-     "start": 143.442,
-     "end": 146.914,
+     "start": 139.418,
+     "end": 142.695,
      "text": "pas seulement à répondre à un environnement juridique."
     },
     {
-     "start": 147.214,
-     "end": 150.535,
+     "start": 142.995,
+     "end": 146.316,
      "text": "Il s’agit de protéger sa mission d’intérêt général, les personnes"
     },
     {
-     "start": 150.575,
-     "end": 154.103,
+     "start": 146.356,
+     "end": 149.884,
      "text": "accompagnées, ses décideurs, ses collaborateurs, ses ressources et la"
     },
     {
-     "start": 154.143,
-     "end": 156.142,
+     "start": 149.924,
+     "end": 151.923,
      "text": "confiance de ses partenaires."
     },
     {
-     "start": 157.14,
-     "end": 159.669,
+     "start": 152.92,
+     "end": 155.449,
      "text": "Ce cadre protège aussi celles et ceux qui décident."
     },
     {
-     "start": 159.709,
-     "end": 163.222,
+     "start": 155.489,
+     "end": 159.002,
      "text": "Lorsqu’une même personne siège dans plusieurs instances, selon une logique de"
     },
     {
-     "start": 163.262,
-     "end": 165.783,
+     "start": 159.042,
+     "end": 161.563,
      "text": "réseau, quatre questions deviennent essentielles."
     },
     {
-     "start": 165.823,
-     "end": 169.259,
+     "start": 161.603,
+     "end": 165.039,
      "text": "Pour le compte de quelle personne morale la décision est-elle prise ?"
     },
     {
-     "start": 169.299,
-     "end": 170.89,
+     "start": 165.079,
+     "end": 166.67,
      "text": "Quelle instance doit l’autoriser ?"
     },
     {
-     "start": 170.93,
-     "end": 172.82,
+     "start": 166.71,
+     "end": 168.6,
      "text": "Quelle délégation permet de signer ?"
     },
     {
-     "start": 172.86,
-     "end": 175.4,
+     "start": 168.64,
+     "end": 171.18,
      "text": "Quelles informations remonter à chaque gouvernance ?"
     },
     {
-     "start": 175.44,
-     "end": 179.247,
+     "start": 171.22,
+     "end": 175.027,
      "text": "Des réponses écrites et partagées valent mieux que des usages implicites."
     },
     {
-     "start": 179.287,
-     "end": 182.682,
+     "start": 175.067,
+     "end": 178.462,
      "text": "En cas de contrôle, pouvoir le démontrer est une protection."
     },
     {
-     "start": 183.38,
-     "end": 187.163,
+     "start": 179.16,
+     "end": 182.943,
      "text": "Le dispositif proposé repose sur les trois piliers recommandés par l’Agence"
     },
     {
-     "start": 187.203,
-     "end": 191.138,
+     "start": 182.983,
+     "end": 186.918,
      "text": "française anticorruption : l’engagement de la gouvernance, la cartographie des"
     },
     {
-     "start": 191.178,
-     "end": 193.069,
+     "start": 186.958,
+     "end": 188.849,
      "text": "risques et des mesures adaptées."
     },
     {
-     "start": 193.109,
-     "end": 196.759,
+     "start": 188.889,
+     "end": 192.539,
      "text": "Concrètement : un code de conduite, une politique de gestion des conflits"
     },
     {
-     "start": 196.799,
-     "end": 200.701,
+     "start": 192.579,
+     "end": 196.481,
      "text": "d’intérêts et des mandats croisés, un dispositif d’alerte interne sécurisé,"
     },
     {
-     "start": 200.741,
-     "end": 204.582,
+     "start": 196.521,
+     "end": 200.362,
      "text": "une évaluation proportionnée des tiers, des contrôles comptables ciblés et un"
     },
     {
-     "start": 204.622,
-     "end": 205.789,
+     "start": 200.402,
+     "end": 201.569,
      "text": "plan de formation."
     },
     {
-     "start": 205.829,
-     "end": 210.294,
+     "start": 201.609,
+     "end": 206.074,
      "text": "Proportionné signifie graduer les exigences selon les montants, l’urgence et les risques."
     },
     {
-     "start": 210.334,
-     "end": 212.953,
+     "start": 206.114,
+     "end": 208.733,
      "text": "L’objectif est de sécuriser, sans alourdir."
     },
     {
-     "start": 213.65,
-     "end": 216.716,
+     "start": 209.43,
+     "end": 212.496,
      "text": "La démarche se déploierait progressivement, sur deux ans."
     },
     {
-     "start": 216.756,
-     "end": 219.308,
+     "start": 212.536,
+     "end": 215.088,
      "text": "Année 1 : comprendre, cartographier, concevoir."
     },
     {
-     "start": 219.348,
-     "end": 223.138,
+     "start": 215.128,
+     "end": 218.918,
      "text": "Cadrage, diagnostic, cartographie des risques, dispositif cible."
     },
     {
-     "start": 223.178,
-     "end": 225.221,
+     "start": 218.958,
+     "end": 221.001,
      "text": "Année 2 : valider, déployer, ajuster."
     },
     {
-     "start": 225.261,
-     "end": 228.505,
+     "start": 221.041,
+     "end": 224.285,
      "text": "Validation, formation, pilote, généralisation, bilan."
     },
     {
-     "start": 228.545,
-     "end": 231.012,
+     "start": 224.325,
+     "end": 226.792,
      "text": "Des indicateurs en mesureront l’effectivité."
     },
     {
-     "start": 231.052,
-     "end": 234.543,
+     "start": 226.832,
+     "end": 230.323,
      "text": "Soyons lucides : aucun dispositif ne supprime totalement le risque ;"
     },
     {
-     "start": 234.583,
-     "end": 239.548,
+     "start": 230.363,
+     "end": 235.328,
      "text": "il permet de le réduire, de le maîtriser et de démontrer la diligence de la Fondation."
     },
     {
-     "start": 240.25,
-     "end": 242.782,
+     "start": 236.03,
+     "end": 238.562,
      "text": "Il est donc proposé au conseil d’administration :"
     },
     {
-     "start": 242.822,
-     "end": 245.714,
+     "start": 238.602,
+     "end": 241.494,
      "text": "de reconnaître l’intérêt stratégique de la démarche ;"
     },
     {
-     "start": 245.754,
-     "end": 248.689,
+     "start": 241.534,
+     "end": 244.469,
      "text": "d’autoriser le diagnostic et la cartographie des risques ;"
     },
     {
-     "start": 248.729,
-     "end": 251.301,
+     "start": 244.509,
+     "end": 247.081,
      "text": "de confier le portage à la Direction générale ;"
     },
     {
-     "start": 251.341,
-     "end": 256.603,
+     "start": 247.121,
+     "end": 252.383,
      "text": "et de confier le pilotage à la Direction juridique, avec un comité de pilotage transversal,"
     },
     {
-     "start": 256.643,
-     "end": 260.612,
+     "start": 252.423,
+     "end": 256.392,
      "text": "et un compte rendu annuel au conseil d’administration, complété par un suivi"
     },
     {
-     "start": 260.652,
-     "end": 262.389,
+     "start": 256.432,
+     "end": 258.169,
      "text": "intermédiaire par le Bureau."
     },
     {
-     "start": 262.429,
-     "end": 266.521,
+     "start": 258.209,
+     "end": 262.301,
      "text": "Le dispositif définitif restera soumis aux instances compétentes."
     },
     {
-     "start": 266.921,
-     "end": 270.312,
+     "start": 262.701,
+     "end": 266.092,
      "text": "Protéger la mission, les personnes, les décideurs et la confiance :"
     },
     {
-     "start": 270.352,
-     "end": 274.949,
+     "start": 266.132,
+     "end": 270.729,
      "text": "c’est la trajectoire, prudente mais résolue, que nous vous proposons de valider."
     }
    ]
   }
  },
- "total": 281.45
+ "total": 277.23
 }
