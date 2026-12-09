@@ -1,36 +1,316 @@
 1
-00:00:02,400 --> 00:00:04,497
+00:00:02,200 --> 00:00:04,221
 Prévenir les atteintes à la probité.
 
 2
-00:00:04,537 --> 00:00:08,236
+00:00:04,261 --> 00:00:08,161
 Pour la Fondation OVE, c’est d’abord une question de confiance.
 
 3
-00:00:08,276 --> 00:00:12,350
+00:00:08,201 --> 00:00:12,042
 Cette présentation de la Direction juridique explique pourquoi une démarche
 
 4
-00:00:12,390 --> 00:00:16,840
+00:00:12,082 --> 00:00:16,307
 structurée, inspirée de la loi Sapin 2, présente un intérêt stratégique.
 
 5
-00:00:17,890 --> 00:00:22,074
-Pour la Fondation OVE, appliquer les principes de la loi Sapin 2 ne consiste
+00:00:17,010 --> 00:00:21,160
+La Fondation OVE est une fondation reconnue d’utilité publique.
 
 6
-00:00:22,114 --> 00:00:25,616
-pas seulement à répondre à un environnement juridique.
+00:00:21,200 --> 00:00:25,949
+Avec l’ensemble des entités de son réseau, elle représente un budget consolidé
 
 7
-00:00:25,976 --> 00:00:29,507
-Il s’agit de protéger sa mission d’intérêt général, les personnes
+00:00:25,989 --> 00:00:30,302
+d’environ 280 millions d’euros et mobilise près de 2 500 salariés.
 
 8
-00:00:29,547 --> 00:00:33,298
-accompagnées, ses décideurs, ses collaborateurs, ses ressources et la
+00:00:30,342 --> 00:00:34,611
+Elle accompagne chaque année un peu plus de 6 000 personnes sur l’ensemble du territoire.
 
 9
-00:00:33,338 --> 00:00:35,431
+00:00:34,651 --> 00:00:38,881
+Sa gouvernance repose sur un conseil d’administration de 15 membres, un Bureau
+
+10
+00:00:38,921 --> 00:00:40,844
+et une direction générale.
+
+11
+00:00:41,540 --> 00:00:44,470
+Autour d’elle s’est constitué un écosystème structuré :
+
+12
+00:00:44,510 --> 00:00:48,520
+le Fonds de dotation IMOVE, véhicule immobilier et financier, et plus de 35
+
+13
+00:00:48,560 --> 00:00:51,844
+sociétés civiles immobilières qui portent le patrimoine.
+
+14
+00:00:51,884 --> 00:00:54,519
+S’y ajoutent cinq associations partenaires :
+
+15
+00:00:54,559 --> 00:00:57,558
+AMICIAL, gouvernée avec la Croix-Rouge française ;
+
+16
+00:00:57,598 --> 00:01:01,692
+OVE Plenior, qui mutualise ses fonctions support avec la Fondation ;
+
+17
+00:01:01,732 --> 00:01:04,428
+OVE Caraïbes, en outre-mer ; OVE Transition ;
+
+18
+00:01:04,468 --> 00:01:08,071
+et Ressourcial, pour des prestations au sein du réseau.
+
+19
+00:01:08,111 --> 00:01:10,989
+Cette organisation répond à des objectifs légitimes :
+
+20
+00:01:11,029 --> 00:01:14,733
+coopérer, mutualiser, se spécialiser, distinguer le médico-social du
+
+21
+00:01:14,773 --> 00:01:16,244
+patrimoine immobilier.
+
+22
+00:01:16,284 --> 00:01:20,211
+Elle multiplie aussi les conventions, les flux et les mandats croisés exercés
+
+23
+00:01:20,251 --> 00:01:22,502
+par un nombre limité de décideurs.
+
+24
+00:01:22,802 --> 00:01:26,081
+Cette configuration ne révèle, en elle-même, aucune irrégularité ;
+
+25
+00:01:26,121 --> 00:01:28,632
+elle appelle simplement un cadre commun.
+
+26
+00:01:29,330 --> 00:01:33,205
+Sur le plan juridique, l’article 17 de la loi Sapin 2 impose un programme
+
+27
+00:01:33,245 --> 00:01:37,098
+anticorruption à certaines entreprises dépassant des seuils précis.
+
+28
+00:01:37,138 --> 00:01:40,708
+Sans analyse complémentaire, on ne peut affirmer que la Fondation y est
+
+29
+00:01:40,748 --> 00:01:43,092
+assujettie comme une société commerciale.
+
+30
+00:01:43,132 --> 00:01:46,838
+En revanche, l’article 3 habilite l’Agence française anticorruption à
+
+31
+00:01:46,878 --> 00:01:51,481
+contrôler, de sa propre initiative, les fondations reconnues d’utilité publique.
+
+32
+00:01:51,521 --> 00:01:55,546
+Elle examine leurs procédures contre la corruption, le trafic d’influence, la
+
+33
+00:01:55,586 --> 00:02:00,203
+prise illégale d’intérêts, le détournement de fonds publics ou le favoritisme.
+
+34
+00:02:00,900 --> 00:02:04,305
+Pourquoi agir maintenant ? Parce que l’environnement devient plus exigeant.
+
+35
+00:02:04,345 --> 00:02:08,019
+Les financeurs publics attendent des garanties de bonne gouvernance, et les
+
+36
+00:02:08,059 --> 00:02:10,894
+affaires récentes du secteur ont accru la vigilance.
+
+37
+00:02:10,934 --> 00:02:14,823
+S’en tenir à des dispositifs dispersés exposerait peu à peu la mission, les
+
+38
+00:02:14,863 --> 00:02:18,558
+décideurs, les financements et la réputation de la Fondation.
+
+39
+00:02:19,260 --> 00:02:23,402
+Pour la Fondation OVE, appliquer les principes de la loi Sapin 2 ne consiste
+
+40
+00:02:23,442 --> 00:02:26,914
+pas seulement à répondre à un environnement juridique.
+
+41
+00:02:27,214 --> 00:02:30,535
+Il s’agit de protéger sa mission d’intérêt général, les personnes
+
+42
+00:02:30,575 --> 00:02:34,103
+accompagnées, ses décideurs, ses collaborateurs, ses ressources et la
+
+43
+00:02:34,143 --> 00:02:36,142
 confiance de ses partenaires.
+
+44
+00:02:37,140 --> 00:02:39,669
+Ce cadre protège aussi celles et ceux qui décident.
+
+45
+00:02:39,709 --> 00:02:43,222
+Lorsqu’une même personne siège dans plusieurs instances, selon une logique de
+
+46
+00:02:43,262 --> 00:02:45,783
+réseau, quatre questions deviennent essentielles.
+
+47
+00:02:45,823 --> 00:02:49,259
+Pour le compte de quelle personne morale la décision est-elle prise ?
+
+48
+00:02:49,299 --> 00:02:50,890
+Quelle instance doit l’autoriser ?
+
+49
+00:02:50,930 --> 00:02:52,820
+Quelle délégation permet de signer ?
+
+50
+00:02:52,860 --> 00:02:55,400
+Quelles informations remonter à chaque gouvernance ?
+
+51
+00:02:55,440 --> 00:02:59,247
+Des réponses écrites et partagées valent mieux que des usages implicites.
+
+52
+00:02:59,287 --> 00:03:02,682
+En cas de contrôle, pouvoir le démontrer est une protection.
+
+53
+00:03:03,380 --> 00:03:07,163
+Le dispositif proposé repose sur les trois piliers recommandés par l’Agence
+
+54
+00:03:07,203 --> 00:03:11,138
+française anticorruption : l’engagement de la gouvernance, la cartographie des
+
+55
+00:03:11,178 --> 00:03:13,069
+risques et des mesures adaptées.
+
+56
+00:03:13,109 --> 00:03:16,759
+Concrètement : un code de conduite, une politique de gestion des conflits
+
+57
+00:03:16,799 --> 00:03:20,701
+d’intérêts et des mandats croisés, un dispositif d’alerte interne sécurisé,
+
+58
+00:03:20,741 --> 00:03:24,582
+une évaluation proportionnée des tiers, des contrôles comptables ciblés et un
+
+59
+00:03:24,622 --> 00:03:25,789
+plan de formation.
+
+60
+00:03:25,829 --> 00:03:30,294
+Proportionné signifie graduer les exigences selon les montants, l’urgence et les risques.
+
+61
+00:03:30,334 --> 00:03:32,953
+L’objectif est de sécuriser, sans alourdir.
+
+62
+00:03:33,650 --> 00:03:36,716
+La démarche se déploierait progressivement, sur deux ans.
+
+63
+00:03:36,756 --> 00:03:39,308
+Année 1 : comprendre, cartographier, concevoir.
+
+64
+00:03:39,348 --> 00:03:43,138
+Cadrage, diagnostic, cartographie des risques, dispositif cible.
+
+65
+00:03:43,178 --> 00:03:45,221
+Année 2 : valider, déployer, ajuster.
+
+66
+00:03:45,261 --> 00:03:48,505
+Validation, formation, pilote, généralisation, bilan.
+
+67
+00:03:48,545 --> 00:03:51,012
+Des indicateurs en mesureront l’effectivité.
+
+68
+00:03:51,052 --> 00:03:54,543
+Soyons lucides : aucun dispositif ne supprime totalement le risque ;
+
+69
+00:03:54,583 --> 00:03:59,548
+il permet de le réduire, de le maîtriser et de démontrer la diligence de la Fondation.
+
+70
+00:04:00,250 --> 00:04:02,782
+Il est donc proposé au conseil d’administration :
+
+71
+00:04:02,822 --> 00:04:05,714
+de reconnaître l’intérêt stratégique de la démarche ;
+
+72
+00:04:05,754 --> 00:04:08,689
+d’autoriser le diagnostic et la cartographie des risques ;
+
+73
+00:04:08,729 --> 00:04:11,301
+de confier le portage à la Direction générale ;
+
+74
+00:04:11,341 --> 00:04:16,603
+et de confier le pilotage à la Direction juridique, avec un comité de pilotage transversal,
+
+75
+00:04:16,643 --> 00:04:20,612
+et un compte rendu annuel au conseil d’administration, complété par un suivi
+
+76
+00:04:20,652 --> 00:04:22,389
+intermédiaire par le Bureau.
+
+77
+00:04:22,429 --> 00:04:26,521
+Le dispositif définitif restera soumis aux instances compétentes.
+
+78
+00:04:26,921 --> 00:04:30,312
+Protéger la mission, les personnes, les décideurs et la confiance :
+
+79
+00:04:30,352 --> 00:04:34,949
+c’est la trajectoire, prudente mais résolue, que nous vous proposons de valider.
 

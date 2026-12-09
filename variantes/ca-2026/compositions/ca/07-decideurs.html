@@ -1,0 +1,135 @@
+<template>
+<style>
+@font-face { font-family: "Montserrat"; src: url("assets/fonts/Montserrat-VF.ttf") format("truetype"); font-weight: 100 900; }
+@font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-VF.ttf") format("truetype"); font-weight: 200 900; }
+#root { position: absolute; inset: 0; overflow: hidden; font-family: "Source Sans 3", sans-serif; color: #25282B; }
+#root .bg { position: absolute; inset: 0; background: #F6F6F2; }
+#root .bg.dark { background: #1F2326; }
+#root .abs { position: absolute; }
+#root .h1 { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 72px; line-height: 1.1; letter-spacing: -0.01em; }
+#root .h2 { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 52px; line-height: 1.15; letter-spacing: -0.01em; }
+#root .h3 { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 34px; line-height: 1.2; }
+#root .body { font-size: 30px; line-height: 1.35; color: #55595D; }
+#root .label { font-size: 22px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #5C6600; }
+#root .card { position: absolute; background: #FFFFFF; border-radius: 18px; box-shadow: 0 10px 30px rgba(37,40,43,0.08); }
+#root .card.top { border-top: 6px solid #B4C908; }
+#root .chip { display: inline-flex; align-items: center; gap: 12px; padding: 12px 22px; border-radius: 999px; background: #FFFFFF; border: 2px solid #D5D7D2; font-size: 26px; font-weight: 600; color: #25282B; white-space: nowrap; }
+#root .chip .ic { width: 30px; height: 30px; color: #5C6600; }
+#root .badge { width: 84px; height: 84px; border-radius: 50%; background: #EEF3C4; color: #5C6600; display: flex; align-items: center; justify-content: center; }
+#root .ic { display: block; }
+#root .row { display: flex; gap: 20px; align-items: center; }
+#root .marker { position: absolute; left: 192px; top: 108px; display: flex; align-items: center; gap: 18px; }
+#root .marker .mb { display: flex; flex-direction: column; gap: 5px; }
+#root .marker .mb i { display: block; height: 7px; border-radius: 4px; background: #B4C908; }
+#root .marker .mb i:nth-child(2) { background: #DCE58A; }
+#root .marker .mb i:nth-child(3) { background: #878787; }
+#root .marker .ml { font-size: 22px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #6B6F72; }
+#root .marker.light .ml { color: #C9CCCF; }
+#root .bands { position: absolute; inset: 0; pointer-events: none; z-index: 50; }
+#root .bands i { position: absolute; left: 0; width: 100%; height: 33.6%; display: block; }
+#root .bands i:nth-child(1) { top: 0; background: #B4C908; }
+#root .bands i:nth-child(2) { top: 33.2%; background: #DCE58A; }
+#root .bands i:nth-child(3) { top: 66.4%; background: #878787; }
+#root .num { display: inline-flex; align-items: center; justify-content: center; width: 54px; height: 54px; border-radius: 50%; background: #B4C908; color: #25282B; font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 26px; flex: none; }
+
+#root .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#root .wi, #root .ch { display: inline-block; }
+#root .amb { position: absolute; right: -260px; top: 90px; width: 1100px; height: 620px; transform: rotate(-12deg); pointer-events: none; }
+#root .amb i { position: absolute; left: 0; height: 130px; border-radius: 65px; display: block; }
+#root .amb i:nth-child(1) { top: 0; width: 1100px; background: rgba(180,201,8,0.09); }
+#root .amb i:nth-child(2) { top: 175px; left: 160px; width: 900px; background: rgba(220,229,138,0.20); }
+#root .amb i:nth-child(3) { top: 350px; left: 320px; width: 700px; background: rgba(135,135,135,0.07); }
+#root .amb.dk i:nth-child(1) { background: rgba(180,201,8,0.10); }
+#root .amb.dk i:nth-child(2) { background: rgba(220,229,138,0.06); }
+#root .amb.dk i:nth-child(3) { background: rgba(255,255,255,0.04); }
+#root .dots { position: absolute; left: -60px; top: -60px; width: 2040px; height: 1200px; background-image: radial-gradient(rgba(37,40,43,0.07) 1.6px, transparent 1.8px); background-size: 28px 28px; pointer-events: none; }
+#root .dots.dk { background-image: radial-gradient(rgba(255,255,255,0.06) 1.6px, transparent 1.8px); }
+#root .prog { position: absolute; left: 0; top: 0; width: 1920px; height: 6px; background: rgba(135,135,135,0.16); z-index: 40; }
+#root .prog i { position: absolute; left: 0; top: 0; width: 1920px; height: 6px; background: #B4C908; display: block; transform-origin: left center; }
+#root .ring { position: absolute; border-radius: 50%; border: 3px solid #B4C908; pointer-events: none; opacity: 0; }
+</style>
+<div id="root" data-composition-id="07-decideurs" data-width="1920" data-height="1080" data-duration="26.24">
+  <div id="s07-scene" class="clip" data-start="0" data-duration="26.24" data-track-index="0" style="position:absolute;inset:0">
+  <div class="bg"></div>
+  <div class="dots s07-dots"></div><div class="amb"><i class="s07-a1"></i><i class="s07-a2"></i><i class="s07-a3"></i></div>
+  <div class="s07-content" style="position:absolute;inset:0">
+  <div class="marker"><div class="mb"><i style="width:46px"></i><i style="width:34px"></i><i style="width:22px"></i></div><div class="ml">06 — Protéger les décideurs</div></div>
+  <div class="abs h2 s07-t" style="left:192px;top:170px;width:1536px">Celles et ceux qui décident</div>
+  <svg class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080"><line class="s07-ln" x1="430" y1="560" x2="600" y2="330" pathLength="1" stroke="#B4C908" stroke-width="4" stroke-dasharray="1" stroke-dashoffset="1"/><line class="s07-ln" x1="430" y1="560" x2="600" y2="530" pathLength="1" stroke="#B4C908" stroke-width="4" stroke-dasharray="1" stroke-dashoffset="1"/><line class="s07-ln" x1="430" y1="560" x2="600" y2="730" pathLength="1" stroke="#B4C908" stroke-width="4" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+  <div class="abs s07-pp" style="left:290px;top:490px;width:140px;height:140px;border-radius:50%;background:#fff;border:3px solid #878787;color:#55595D;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(37,40,43,0.08)"><svg class="ic " width="70" height="70" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle pathLength="1" cx="24" cy="15" r="7"/><path pathLength="1" d="M10 42c0-9 6-15 14-15s14 6 14 15"/></svg></div>
+  <div class="card s07-in0" style="left:600px;top:278px;width:290px;height:104px;padding:16px 24px;box-sizing:border-box;border-left:6px solid #DCE58A">
+    <div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:26px">Instance A</div><div style="font-size:22px;color:#6B6F72">fondation</div></div>
+  <div class="card s07-in1" style="left:600px;top:478px;width:290px;height:104px;padding:16px 24px;box-sizing:border-box;border-left:6px solid #DCE58A">
+    <div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:26px">Instance B</div><div style="font-size:22px;color:#6B6F72">fonds de dotation</div></div>
+  <div class="card s07-in2" style="left:600px;top:678px;width:290px;height:104px;padding:16px 24px;box-sizing:border-box;border-left:6px solid #DCE58A">
+    <div style="font-family:Montserrat,sans-serif;font-weight:700;font-size:26px">Instance C</div><div style="font-size:22px;color:#6B6F72">association</div></div>
+  <div class="card top s07-q1" style="left:960px;top:290px;width:374px;height:200px;padding:28px 28px;box-sizing:border-box">
+    <div class="num">1</div><div class="h3" style="margin-top:16px;font-size:27px">Pour le compte de quelle personne morale ?</div></div>
+  <div class="card top s07-q2" style="left:1354px;top:290px;width:374px;height:200px;padding:28px 28px;box-sizing:border-box">
+    <div class="num">2</div><div class="h3" style="margin-top:16px;font-size:27px">Quelle instance autorise ?</div></div>
+  <div class="card top s07-q3" style="left:960px;top:512px;width:374px;height:200px;padding:28px 28px;box-sizing:border-box">
+    <div class="num">3</div><div class="h3" style="margin-top:16px;font-size:27px">Quelle délégation pour signer ?</div></div>
+  <div class="card top s07-q4" style="left:1354px;top:512px;width:374px;height:200px;padding:28px 28px;box-sizing:border-box">
+    <div class="num">4</div><div class="h3" style="margin-top:16px;font-size:27px">Quelles informations remonter ?</div></div>
+  <div class="abs s07-hl row" style="left:170px;top:652px;width:380px;justify-content:center;font-size:24px;font-weight:700;color:#5C6600;gap:10px"><svg class="ic " width="34" height="34" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M14 6h14l8 8v28H14z"/><path pathLength="1" d="M28 6v8h8M19 22h12M19 28h12M19 34h8"/></svg>Réponses écrites et partagées</div>
+  <div class="card s07-c" style="left:960px;top:752px;width:768px;height:96px;padding:0 28px;box-sizing:border-box;display:flex;align-items:center;gap:18px;background:#25282B;color:#fff">
+    <span style="color:#B4C908"><svg class="ic " width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M24 6l14 5v11c0 9-6 16-14 20-8-4-14-11-14-20V11z"/><path pathLength="1" d="M17 24l5 5 9-10"/></svg></span><span style="font-family:Montserrat,sans-serif;font-weight:700;font-size:30px">Pouvoir démontrer, c’est se protéger</span></div>
+  </div>
+  
+  <div class="bands s07-bands" data-layout-allow-occlusion data-layout-allow-overlap><i data-layout-allow-occlusion data-layout-allow-overlap></i><i data-layout-allow-occlusion data-layout-allow-overlap></i><i data-layout-allow-occlusion data-layout-allow-overlap></i></div>
+  </div>
+</div>
+<script>
+(() => {
+  const tl = gsap.timeline({ paused: true });
+
+  const q = (s) => document.querySelectorAll(s);
+  const rise0 = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, y: o.y ?? 28 }, { opacity: 1, y: 0, duration: o.d ?? 0.7, ease: "power3.out", stagger: o.st ?? 0, immediateRender: o.ir ?? true }, t);
+  const slide0 = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, x: o.x ?? -36 }, { opacity: 1, x: 0, duration: o.d ?? 0.7, ease: "power3.out", stagger: o.st ?? 0 }, t);
+  const pop0 = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, scale: o.s ?? 0.88 }, { opacity: 1, scale: 1, duration: o.d ?? 0.65, ease: "back.out(1.6)", stagger: o.st ?? 0 }, t);
+  const fade = (s, t, o = {}) => tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: o.d ?? 0.6, ease: "power1.out", stagger: o.st ?? 0 }, t);
+  const draw = (s, t, d = 1) => tl.fromTo(s, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut" }, t);
+  const count = (sel, to, t, d = 1.6) => { const el = document.querySelector(sel); const o = { v: 0 };
+    tl.fromTo(o, { v: 0 }, { v: to, duration: d, ease: "power2.out", onUpdate: () => { el.textContent = Math.round(o.v).toLocaleString("fr-FR").replace(/\s/g, "\u202f"); } }, t); };
+
+  const ink = (s, t) => { const sel = s.split(",").map((x) => x.trim() + " .ic > *").join(", "); const els = document.querySelectorAll(sel);
+    if (els.length) tl.fromTo(els, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, ease: "power2.inOut", stagger: 0.03 }, t + 0.12); };
+  const rise = (s, t, o = {}) => { rise0(s, t, { ...o, d: o.d ?? 0.75 }); ink(s, t); };
+  const pop = (s, t, o = {}) => { pop0(s, t, o); ink(s, t); };
+  const slide = (s, t, o = {}) => { slide0(s, t, o); ink(s, t); };
+  const title = (s, t) => { q(s).forEach((el) => { if (!el.dataset.split) { el.dataset.split = "1";
+      el.innerHTML = el.textContent.trim().split(/\s+/).map((w) => '<span class="w"><span class="wi">' + w + "</span></span>").join(" "); } });
+    tl.fromTo(s + " .wi", { yPercent: 115, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.9, ease: "power4.out", stagger: 0.07 }, t); };
+  const spell = (s, t, st = 0.04) => { q(s).forEach((el) => { if (!el.dataset.split) { el.dataset.split = "1";
+      el.innerHTML = [...el.textContent].map((ch) => '<span class="ch">' + (ch === " " ? "&nbsp;" : ch) + "</span>").join(""); } });
+    tl.fromTo(s + " .ch", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out", stagger: st }, t); };
+  const ring = (s, t) => { tl.set(s, { opacity: 0.75, scale: 1 }, t); tl.to(s, { opacity: 0, scale: 1.7, duration: 1.3, ease: "power2.out" }, t); };
+  const float = (s, t, end, amp = 6) => { const n = Math.max(0, Math.floor((end - t) / 2.4) - 1);
+    if (n > 0) tl.fromTo(s, { y: 0 }, { y: -amp, duration: 2.4, ease: "sine.inOut", yoyo: true, repeat: n, immediateRender: false, stagger: 0.3 }, t); };
+
+  tl.fromTo(".s07-dots", { y: 0 }, { y: -56, duration: 26.24, ease: "none" }, 0);
+  tl.fromTo(".s07-a1", { x: 60 }, { x: -150, duration: 26.24, ease: "none" }, 0);
+  tl.fromTo(".s07-a2", { x: 30 }, { x: -100, duration: 26.24, ease: "none" }, 0);
+  tl.fromTo(".s07-a3", { x: 0 }, { x: -60, duration: 26.24, ease: "none" }, 0);
+  tl.fromTo(".s07-content", { scale: 1 }, { scale: 1.02, transformOrigin: "50% 45%", duration: 26.24, ease: "sine.inOut" }, 0);
+  title(".s07-t", 0.55);
+  pop(".s07-pp", 3.12);
+  draw(".s07-ln:nth-of-type(1)", 4.77, 0.6);
+  slide(".s07-in0", 5.07, { x: -20 });
+  draw(".s07-ln:nth-of-type(2)", 5.02, 0.6);
+  slide(".s07-in1", 5.32, { x: -20 });
+  draw(".s07-ln:nth-of-type(3)", 5.27, 0.6);
+  slide(".s07-in2", 5.57, { x: -20 });
+  rise(".s07-q1", 9.13, { y: 30 });
+  rise(".s07-q2", 12.61, { y: 30 });
+  rise(".s07-q3", 14.24, { y: 30 });
+  rise(".s07-q4", 16.17, { y: 30 });
+  rise(".s07-hl", 18.85, { y: 12 });
+  rise(".s07-c", 22.70, { y: 24 });
+  tl.fromTo(".s07-bands i", { xPercent: 0 }, { xPercent: 101, duration: 0.6, ease: "power3.inOut", stagger: 0.07 }, 0.04);
+  tl.fromTo(".s07-bands i", { xPercent: -101 }, { xPercent: 0, duration: 0.5, ease: "power3.inOut", stagger: 0.06, immediateRender: false }, 25.44);
+  tl.set(".s07-content", { opacity: 0 }, 26.10);
+  window.__timelines["07-decideurs"] = tl;
+})();
+</script>
+</template>

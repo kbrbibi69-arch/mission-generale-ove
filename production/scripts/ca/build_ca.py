@@ -164,7 +164,7 @@ def c06(c, D):
         t = c.at("b", ph, -0.15)
         js += [f'draw(".{p}-ln:nth-of-type({i+1})", {t - 0.25:.2f}, 0.5);',
                f'tl.fromTo(".{p}-it{i}", {{ opacity: 0, scale: 0.86, filter: "blur(6px)" }}, {{ opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }}, {t:.2f});']
-    sfx("06-proteger", c.at("b") - 0.25, "eclosion")
+    sfx("06-message", c.at("b") - 0.25, "eclosion")
     t_end = c.end("b")
     # bouclier complet : une seule onde parcourt la couronne, la lueur s'élargit (fin de phrase « la confiance de ses partenaires »)
     js += [f'ring(".{p}-ring", {t_end - 0.4:.2f});',
@@ -172,7 +172,65 @@ def c06(c, D):
            f'tl.to(".{p}-core", {{ boxShadow: "0 0 120px rgba(180,201,8,0.55)", duration: 1.2, ease: "power2.out" }}, {t_end - 0.4:.2f});']
     return "\n  ".join(html), js
 
-BUILDERS = {"01-ouverture": c01, "06-proteger": c06}
+# ---------------------------------------------------------------- scène 10 — résolutions et clôture (sombre)
+def c10(c, D):
+    p = "c10"
+    res = [("Reconnaître l’intérêt stratégique de la démarche", "a", "reconnaître"),
+           ("Autoriser le diagnostic et la cartographie des risques", "b", None),
+           ("Confier le portage à la Direction générale", "c", None),
+           ("Confier le pilotage à la Direction juridique, avec un comité de pilotage transversal", "d", None),
+           ("Compte rendu annuel au Conseil d’administration, suivi intermédiaire par le Bureau", "e", None)]
+    html = [f'<div class="abs {p}-list" style="inset:0">',
+            f'<div class="abs kicker {p}-k" style="left:192px;top:110px">Délibération · Conseil d’administration du 15 décembre 2026</div>',
+            f'<div class="abs hero {p}-t" style="left:192px;top:160px;width:1536px;font-size:64px;color:#fff">Ce qui est proposé au <span class="acc">Conseil d’administration</span></div>']
+    js = [f'land(".{p}-k", {c.at("a") - 0.2:.2f}, {{ y: 12 }});', f'words(".{p}-t", {c.at("a"):.2f});']
+    for i, (lab, lid, ph) in enumerate(res):
+        y = 290 + i * 112
+        html.append(f"""<div class="abs {p}-r{i}" style="left:192px;top:{y}px;width:1536px;height:94px;border-radius:18px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.10);display:flex;align-items:center;gap:26px;padding:0 30px;box-sizing:border-box">
+    <div class="num" style="width:58px;height:58px;font-size:28px">{i+1}</div><div style="font-size:34px;font-weight:600;line-height:1.15;color:#fff">{e(lab)}</div></div>""")
+        js.append(f'tl.fromTo(".{p}-r{i}", {{ opacity: 0, x: -40, filter: "blur(6px)" }}, {{ opacity: 1, x: 0, filter: "blur(0px)", duration: 0.7, ease: "expo.out" }}, {c.at(lid, ph, -0.15):.2f});')
+    html.append(f'<div class="abs {p}-n row" style="left:192px;top:880px;gap:16px;font-size:32px;font-weight:600;color:#DCE58A">{icon("doc", 38)}Le dispositif définitif restera soumis aux instances compétentes.</div>')
+    html.append("</div>")
+    js.append(f'land(".{p}-n", {c.at("f"):.2f}, {{ y: 14 }});')
+    # clôture : la liste se retire, la signature s'installe et reste jusqu'à la fin
+    tE = c.at("g", None, -0.55)
+    html.append(f"""<div class="abs {p}-end" style="inset:0">
+    <div class="glow {p}-glow" style="left:460px;top:-120px;width:1000px;height:1000px"></div>
+    <div class="abs {p}-plate" style="left:840px;top:130px;width:240px;height:220px;background:#fff;border-radius:26px;box-shadow:0 24px 60px rgba(0,0,0,0.45);display:flex;align-items:center;justify-content:center">{logo_svg("fondation-ove", p + "-logo", 184)}</div>
+    <div class="abs hero {p}-m" style="left:192px;top:430px;width:1536px;text-align:center;font-size:62px;color:#fff">Protéger la mission, les personnes, les décideurs et la confiance</div>
+    <div class="abs {p}-s" style="left:192px;top:620px;width:1536px;text-align:center;font-family:Montserrat,sans-serif;font-weight:600;font-size:44px;color:#B4C908">Une trajectoire prudente mais résolue</div>
+    <div class="abs {p}-b" style="left:810px;top:712px;width:300px;display:flex;flex-direction:column;gap:8px;align-items:center"><i style="display:block;width:300px;height:10px;border-radius:5px;background:#B4C908"></i><i style="display:block;width:220px;height:10px;border-radius:5px;background:#DCE58A"></i><i style="display:block;width:140px;height:10px;border-radius:5px;background:#878787"></i></div>
+    <div class="abs {p}-f" style="left:0;top:840px;width:1920px;display:flex;justify-content:center"><span class="pill"><i class="dot"></i>Délibération soumise au Conseil d’administration · 15 décembre 2026</span></div>
+  </div>""")
+    lj, _ = logo_js("fondation-ove", f".{p}-logo", tE + 0.6, "resolve")
+    js += [f'blurOut(".{p}-list", {tE:.2f}, 0.35);',
+           f'tl.fromTo(".{p}-end", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.01 }}, {tE + 0.3:.2f});',
+           f'blurIn(".{p}-glow", {tE + 0.3:.2f}, 2, {{ s: 0.8 }});',
+           f'land(".{p}-plate", {tE + 0.4:.2f}, {{ y: 24, d: 0.9 }});', *lj,
+           f'words(".{p}-m", {c.at("g", "Protéger"):.2f});',
+           f'words(".{p}-s", {c.at("g", "prudente", -0.2):.2f});',
+           f'tl.fromTo(".{p}-b i", {{ scaleX: 0 }}, {{ scaleX: 1, duration: 0.8, ease: "expo.out", stagger: 0.12 }}, {c.at("g", "valider"):.2f});',
+           f'blurIn(".{p}-f .pill", {c.end("g") + 0.5:.2f}, 0.8);']
+    sfx("10-decisions", tE + 0.3, "eclosion")
+    B.log_ins("10-decisions", tE + 0.4, D, B.LOGO_FILES["fondation-ove"], "Fondation OVE",
+              "Clôture : signature de la délibération soumise au Conseil d’administration.",
+              "Même vectorisation que l’ouverture ; plaque blanche sur fond sombre ; aucune recoloration.",
+              "Résolution : les trois barres du E arrivent comme les trois bandes de la charte, O et V glissent, soleil et rayons, puis FONDATION.",
+              "Fondu depuis la liste des résolutions.", "Fin du film.")
+    return "\n  ".join(html), js
+
+BUILDERS = {"01-ouverture": c01, "06-message": c06, "10-decisions": c10}  # scènes refondues ; les autres reprennent la V5
+
+class CueCA(Cue):
+    """Repères de la V5 réutilisés : un mot absent du nouveau texte est cherché sous sa forme CA (chiffres mis à jour)."""
+    ALIAS = {"15 000": "6 000"}
+    def at(self, lid, phrase=None, off=0.0):
+        if phrase and phrase not in self.lines[lid]["text"]:
+            phrase = self.ALIAS.get(phrase, phrase)
+        return super().at(lid, phrase, off)
+
+V5_PATCH = {"02-fondation": [('count(".s02-n0", 180,', 'count(".s02-n0", 280,'), ('count(".s02-n2", 15000,', 'count(".s02-n2", 6000,'),
+                             ("budget annuel (environ)", "budget consolidé, réseau compris"), ("personnes accompagnées chaque année", "personnes accompagnées chaque année")]}
 
 def index_file():
     total = TL["total"]
@@ -214,10 +272,18 @@ if __name__ == "__main__":
     open(os.path.join(PROJ, "meta.json"), "w").write(json.dumps({"id": "OVE - CA 15 decembre 2026", "name": "OVE - CA 15 décembre 2026"}, ensure_ascii=False, indent=2))
     n = len(TL["scenes"])
     for i, s in enumerate(TL["scenes"]):
-        c = Cue(s["id"], "ca")
-        html, js = BUILDERS[s["id"]](c, s["duration"])
-        open(os.path.join(PROJ, "compositions", "ca", s["id"] + ".html"), "w").write(
-            stage_file(s["id"], s["duration"], html, "\n  ".join(js), s["theme"], i == 0, i == n - 1, s["start"], TL["total"]))
+        c = CueCA(s["id"], "ca")
+        if s["id"] in BUILDERS:
+            html, js = BUILDERS[s["id"]](c, s["duration"])
+            out = stage_file(s["id"], s["duration"], html, "\n  ".join(js), s["theme"], i == 0, i == n - 1, s["start"], TL["total"])
+        else:  # scène de la V5, reprise telle quelle sur la nouvelle voix
+            html, js = B.BUILDERS[s["id"]](c, "sobre", s["duration"])
+            for a, b in V5_PATCH.get(s["id"], []):
+                assert a in html + js, (s["id"], a); html, js = html.replace(a, b), js.replace(a, b)
+            out = B.scene_file(s["id"], s["duration"], html, js, i == 0, i == n - 1, s["start"], TL["total"])
+            out = re.sub(r'<div class="prog"><i class="s\d\d-pg"></i></div>', "", out)  # barre de progression retirée (projection)
+            out = re.sub(r"\n\s*tl\.fromTo\(\.?\"\.s\d\d-pg\"[^\n]*", "", out)
+        open(os.path.join(PROJ, "compositions", "ca", s["id"] + ".html"), "w").write(out)
     open(os.path.join(PROJ, "index.html"), "w").write(index_file())
     for i, s in enumerate(TL["scenes"]):  # volets des trois bandes : un souffle à chaque passage
         if i == 0: SFX.append({"t": 0.1, "kind": "souffle"})

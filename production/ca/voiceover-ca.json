@@ -1,7 +1,7 @@
 {
  "titre": "Fondation OVE — Prévenir les atteintes à la probité — Conseil d'administration du 15 décembre 2026",
  "voice": "ff_siwis",
- "speed": 1.1,
+ "speed": 1.18,
  "ove": {
   "methode": "greffe",
   "source": "production/enregistrement/voix-ove-utilisateur.m4a",
@@ -59,7 +59,7 @@
     },
     {
      "id": "d",
-     "text": "Sa gouvernance repose sur un Conseil d’administration de 15 membres, un Bureau et une Direction générale.",
+     "text": "Sa gouvernance repose sur un conseil d’administration de 15 membres, un Bureau et une direction générale.",
      "say": "Sa gouvernance repose sur un Conseil d'administration de quinze membres, un Bureau, et une Direction générale."
     }
    ]
@@ -144,7 +144,7 @@
    ]
   },
   {
-   "id": "06-proteger",
+   "id": "06-message",
    "theme": "sombre",
    "lines": [
     {
@@ -196,12 +196,12 @@
      "say": "Quelles informations remonter à chaque gouvernance ?"
     },
     {
-     "id": "c",
+     "id": "h2",
      "text": "Des réponses écrites et partagées valent mieux que des usages implicites.",
      "say": "Des réponses écrites et partagées valent mieux que des usages implicites."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "En cas de contrôle, pouvoir le démontrer est une protection.",
      "say": "En cas de contrôle, pouvoir le démontrer est une protection."
     }
@@ -232,7 +232,7 @@
      "say": "Proportionné signifie graduer les exigences selon les montants, l'urgence, et les risques."
     },
     {
-     "id": "e",
+     "id": "h3",
      "text": "L’objectif est de sécuriser, sans alourdir.",
      "say": "L'objectif est de sécuriser, sans alourdir."
     }
@@ -249,12 +249,12 @@
     },
     {
      "id": "b",
-     "text": "Année 1 : comprendre, cartographier, concevoir — cadrage, diagnostic, cartographie des risques, dispositif cible.",
+     "text": "Année 1 : comprendre, cartographier, concevoir. Cadrage, diagnostic, cartographie des risques, dispositif cible.",
      "say": "Année un : comprendre, cartographier, concevoir. Cadrage, diagnostic, cartographie des risques, dispositif cible."
     },
     {
      "id": "c",
-     "text": "Année 2 : valider, déployer, ajuster — validation, formation, pilote, généralisation, bilan.",
+     "text": "Année 2 : valider, déployer, ajuster. Validation, formation, pilote, généralisation, bilan.",
      "say": "Année deux : valider, déployer, ajuster. Validation, formation, pilote, généralisation, bilan."
     },
     {
@@ -270,12 +270,12 @@
    ]
   },
   {
-   "id": "10-resolutions",
+   "id": "10-decisions",
    "theme": "sombre",
    "lines": [
     {
      "id": "a",
-     "text": "Il est donc proposé au Conseil d’administration : de reconnaître l’intérêt stratégique de la démarche ;",
+     "text": "Il est donc proposé au conseil d’administration : de reconnaître l’intérêt stratégique de la démarche ;",
      "say": "Il est donc proposé au Conseil d'administration : de reconnaître l'intérêt stratégique de la démarche ;"
     },
     {
@@ -295,24 +295,19 @@
     },
     {
      "id": "e",
-     "text": "et un compte rendu annuel au Conseil d’administration, complété par un suivi intermédiaire par le Bureau.",
+     "text": "et un compte rendu annuel au conseil d’administration, complété par un suivi intermédiaire par le Bureau.",
      "say": "et un compte rendu annuel au Conseil d'administration, complété par un suivi intermédiaire par le Bureau."
     },
     {
      "id": "f",
      "text": "Le dispositif définitif restera soumis aux instances compétentes.",
      "say": "Le dispositif définitif restera soumis aux instances compétentes."
-    }
-   ]
-  },
-  {
-   "id": "11-cloture",
-   "theme": "sombre",
-   "lines": [
+    },
     {
-     "id": "a",
+     "id": "g",
      "text": "Protéger la mission, les personnes, les décideurs et la confiance : c’est la trajectoire, prudente mais résolue, que nous vous proposons de valider.",
-     "say": "Protéger la mission, les personnes, les décideurs, et la confiance : c'est la trajectoire, prudente mais résolue, que nous vous proposons de valider."
+     "say": "Protéger la mission, les personnes, les décideurs, et la confiance : c'est la trajectoire, prudente mais résolue, que nous vous proposons de valider.",
+     "pause_before": 0.6
     }
    ]
   }

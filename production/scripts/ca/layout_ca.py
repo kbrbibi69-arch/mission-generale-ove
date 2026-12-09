@@ -9,8 +9,8 @@ SCRIPT = json.load(open(os.path.join(ROOT, "production", "ca", "voiceover-ca.jso
 man = json.load(open(os.path.join(ROOT, ".media", "voice-ca", "manifest.json")))
 ONLY = sys.argv[1:]
 SCENES = [s for s in SCRIPT["scenes"] if not ONLY or s["id"] in ONLY]
-LEAD_FIRST, LEAD, TAIL, HOLD = 2.4, 0.7, 0.85, 8.0  # ouverture sur fond sombre ; écran final tenu 8 s après la dernière phrase
-GAP_COMMA, GAP = 0.18, 0.36
+LEAD_FIRST, LEAD, TAIL, HOLD = 2.2, 0.55, 0.65, 7.0  # ouverture sur fond sombre ; écran final tenu 8 s après la dernière phrase
+GAP_COMMA, GAP = 0.15, 0.3
 SR = 24000
 gap = lambda text: GAP_COMMA if text.rstrip().endswith((",", ";")) else GAP
 

@@ -60,8 +60,8 @@
 #root .beam { position: absolute; height: 120px; border-radius: 60px; pointer-events: none; }
 #root .wb { display: inline-block; }
 </style>
-<div id="root" data-composition-id="06-proteger" data-width="1920" data-height="1080" data-duration="25.74">
-  <div id="c06-scene" class="clip" data-start="0" data-duration="25.74" data-track-index="0" style="position:absolute;inset:0">
+<div id="root" data-composition-id="06-message" data-width="1920" data-height="1080" data-duration="17.88">
+  <div id="c06-scene" class="clip" data-start="0" data-duration="17.88" data-track-index="0" style="position:absolute;inset:0">
   <div class="bg dark"></div>
   <div class="c06-world abs" style="inset:0"><div class="dots dk"></div><div class="amb dk c06-amb"><i></i><i></i><i></i></div></div>
   
@@ -139,33 +139,35 @@
   const blurOut = (s, t, d = 0.22) => tl.to(s, { opacity: 0, filter: "blur(8px)", duration: d, ease: "power2.in" }, t);
   const land = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, y: o.y ?? 26, filter: "blur(4px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: o.d ?? 0.7, ease: "expo.out", stagger: o.st ?? 0 }, t);
 
-    tl.fromTo(".c06-amb", { x: 0, y: 0 }, { x: -90, y: 24, duration: 25.74, ease: "none" }, 0);
-  tl.fromTo(".c06-world .dots", { x: 0 }, { x: -28, duration: 25.74, ease: "none" }, 0);
-  land(".c06-k", 0.70, { y: 14 });
-  words(".c06-t1", 1.97, 0.08, 0.36);
-  tl.to(".c06-t1 .wb:last-child", { opacity: 0.35, duration: 0.6, ease: "power2.inOut" }, 7.37);
-  blurOut(".c06-k, .c06-t1", 8.24, 0.25);
-  tl.fromTo(".c06-core", { opacity: 0, scale: 0.6, filter: "blur(12px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.9, ease: "expo.out" }, 8.54);
-  tl.fromTo(".c06-glow", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 1.4, ease: "power2.out" }, 8.54);
-  ring(".c06-ring", 8.89);
-  land(".c06-k2", 8.99, { y: 12 });
-  draw(".c06-ln:nth-of-type(1)", 9.74, 0.5);
-  tl.fromTo(".c06-it0", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 9.99);
-  draw(".c06-ln:nth-of-type(2)", 11.43, 0.5);
-  tl.fromTo(".c06-it1", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 11.68);
-  draw(".c06-ln:nth-of-type(3)", 12.95, 0.5);
-  tl.fromTo(".c06-it2", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 13.20);
-  draw(".c06-ln:nth-of-type(4)", 13.76, 0.5);
-  tl.fromTo(".c06-it3", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 14.01);
-  draw(".c06-ln:nth-of-type(5)", 14.84, 0.5);
-  tl.fromTo(".c06-it4", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 15.09);
-  draw(".c06-ln:nth-of-type(6)", 15.77, 0.5);
-  tl.fromTo(".c06-it5", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 16.02);
-  ring(".c06-ring", 17.34);
-  tl.to(".c06-glow", { scale: 1.18, duration: 1.2, ease: "power2.out" }, 17.34);
-  tl.to(".c06-core", { boxShadow: "0 0 120px rgba(180,201,8,0.55)", duration: 1.2, ease: "power2.out" }, 17.34);
+    tl.fromTo(".c06-amb", { x: 0, y: 0 }, { x: -90, y: 24, duration: 17.88, ease: "none" }, 0);
+  tl.fromTo(".c06-world .dots", { x: 0 }, { x: -28, duration: 17.88, ease: "none" }, 0);
+  land(".c06-k", 0.55, { y: 14 });
+  words(".c06-t1", 1.81, 0.08, 0.36);
+  tl.to(".c06-t1 .wb:last-child", { opacity: 0.35, duration: 0.6, ease: "power2.inOut" }, 7.16);
+  blurOut(".c06-k, .c06-t1", 7.95, 0.25);
+  tl.fromTo(".c06-core", { opacity: 0, scale: 0.6, filter: "blur(12px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.9, ease: "expo.out" }, 8.25);
+  tl.fromTo(".c06-glow", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 1.4, ease: "power2.out" }, 8.25);
+  ring(".c06-ring", 8.60);
+  land(".c06-k2", 8.70, { y: 12 });
+  draw(".c06-ln:nth-of-type(1)", 9.38, 0.5);
+  tl.fromTo(".c06-it0", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 9.63);
+  draw(".c06-ln:nth-of-type(2)", 10.96, 0.5);
+  tl.fromTo(".c06-it1", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 11.21);
+  draw(".c06-ln:nth-of-type(3)", 12.39, 0.5);
+  tl.fromTo(".c06-it2", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 12.64);
+  draw(".c06-ln:nth-of-type(4)", 13.16, 0.5);
+  tl.fromTo(".c06-it3", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 13.41);
+  draw(".c06-ln:nth-of-type(5)", 14.18, 0.5);
+  tl.fromTo(".c06-it4", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 14.43);
+  draw(".c06-ln:nth-of-type(6)", 15.05, 0.5);
+  tl.fromTo(".c06-it5", { opacity: 0, scale: 0.86, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.4)" }, 15.30);
+  ring(".c06-ring", 16.53);
+  tl.to(".c06-glow", { scale: 1.18, duration: 1.2, ease: "power2.out" }, 16.53);
+  tl.to(".c06-core", { boxShadow: "0 0 120px rgba(180,201,8,0.55)", duration: 1.2, ease: "power2.out" }, 16.53);
   tl.fromTo(".c06-bands i", { xPercent: 0 }, { xPercent: 101, duration: 0.6, ease: "power3.inOut", stagger: 0.07 }, 0.04);
-  window.__timelines["06-proteger"] = tl;
+  tl.fromTo(".c06-bands i", { xPercent: -101 }, { xPercent: 0, duration: 0.5, ease: "power3.inOut", stagger: 0.06, immediateRender: false }, 17.08);
+  tl.set(".c06-content", { opacity: 0 }, 17.74);
+  window.__timelines["06-message"] = tl;
 })();
 </script>
 </template>
