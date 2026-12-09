@@ -4,3 +4,5 @@ renders/*.log
 renders/.*
 renders/work-*
 __pycache__/
+renders/**/.*.hf-transaction-*/
+renders/**/work-*/
